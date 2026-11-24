@@ -4,37 +4,37 @@
     <title>每日科技热帖</title>
     <link>https://github.com/edwardhanhk/daily-tech-news</link>
     <description>每日自动抓取 Hacker News 和 Reddit 科技热帖</description>
-    <lastBuildDate>Mon, 23 Nov 2026 06:29:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 24 Nov 2026 08:58:59 +0000</lastBuildDate>
     <generator>GitHub Actions + Python</generator>
     <item>
-      <title>[HN] A Partial Evaluator for C</title>
-      <link>https://phoenix.labri.fr/software/tempo/</link>
-      <guid isPermaLink="true">https://phoenix.labri.fr/software/tempo/</guid>
-      <pubDate>Mon, 23 Nov 2026 04:51:48 +0000</pubDate>
+      <title>[HN] 2035 Came Early</title>
+      <link>https://fzakaria.com/2026/11/23/2035-came-early</link>
+      <guid isPermaLink="true">https://fzakaria.com/2026/11/23/2035-came-early</guid>
+      <pubDate>Tue, 24 Nov 2026 06:30:33 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] DeFlock Amerca Facebook Group Suspended as a Dangerous Organization</title>
-      <link>https://www.facebook.com/shugvermonte/posts/the-deflock-america-group-with-over-840k-members-has-been-suspended-by-meta-what/10165140280736049/</link>
-      <guid isPermaLink="true">https://www.facebook.com/shugvermonte/posts/the-deflock-america-group-with-over-840k-members-has-been-suspended-by-meta-what/10165140280736049/</guid>
-      <pubDate>Mon, 23 Nov 2026 04:31:32 +0000</pubDate>
+      <title>[HN] AMD EPYC Zen 6 vs. Zen 1 Performance: 12.1x Geo Mean in Less Than 10 Years</title>
+      <link>https://www.phoronix.com/review/amd-epyc-9006-7601</link>
+      <guid isPermaLink="true">https://www.phoronix.com/review/amd-epyc-9006-7601</guid>
+      <pubDate>Tue, 24 Nov 2026 05:15:22 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] XNU Linux: Full OS X GUI Userspace on Linux</title>
-      <link>https://github.com/AFK-surf/xnulinux</link>
-      <guid isPermaLink="true">https://github.com/AFK-surf/xnulinux</guid>
-      <pubDate>Mon, 23 Nov 2026 03:49:24 +0000</pubDate>
+      <title>[HN] Drone Maps of Salvage Yards</title>
+      <link>https://salvageyarddrone.wordpress.com/</link>
+      <guid isPermaLink="true">https://salvageyarddrone.wordpress.com/</guid>
+      <pubDate>Tue, 24 Nov 2026 04:00:28 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Treemap of the Riemann Hypothesis Lean Proof</title>
-      <link>https://pengowray.github.io/riemann-zeta-proof-visualizer/</link>
-      <guid isPermaLink="true">https://pengowray.github.io/riemann-zeta-proof-visualizer/</guid>
-      <pubDate>Mon, 23 Nov 2026 01:50:23 +0000</pubDate>
+      <title>[HN] Making a dumb TV just smart enough</title>
+      <link>https://qsantos.fr/2026/11/19/making-a-dumb-tv-just-smart-enough/</link>
+      <guid isPermaLink="true">https://qsantos.fr/2026/11/19/making-a-dumb-tv-just-smart-enough/</guid>
+      <pubDate>Tue, 24 Nov 2026 02:46:54 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Free alternative TV network built from the Internet Archive's forgotten videos</title>
-      <link>https://spelunkr.tv</link>
-      <guid isPermaLink="true">https://spelunkr.tv</guid>
-      <pubDate>Mon, 23 Nov 2026 01:13:51 +0000</pubDate>
+      <title>[HN] Declare is a UI language for you and your AI</title>
+      <link>https://davidtemkin.github.io/declarelang/</link>
+      <guid isPermaLink="true">https://davidtemkin.github.io/declarelang/</guid>
+      <pubDate>Tue, 24 Nov 2026 02:36:56 +0000</pubDate>
     </item>
   </channel>
 </rss>
