@@ -4,37 +4,37 @@
     <title>每日科技热帖</title>
     <link>https://github.com/edwardhanhk/daily-tech-news</link>
     <description>每日自动抓取 Hacker News 和 Reddit 科技热帖</description>
-    <lastBuildDate>Tue, 24 Nov 2026 08:58:59 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 25 Nov 2026 07:36:57 +0000</lastBuildDate>
     <generator>GitHub Actions + Python</generator>
     <item>
-      <title>[HN] 2035 Came Early</title>
-      <link>https://fzakaria.com/2026/11/23/2035-came-early</link>
-      <guid isPermaLink="true">https://fzakaria.com/2026/11/23/2035-came-early</guid>
-      <pubDate>Tue, 24 Nov 2026 06:30:33 +0000</pubDate>
+      <title>[HN] Show HN: Old Nvidia and ATI tech demos, running again in the browser</title>
+      <link>https://gpu-demo-gallery.pages.dev/</link>
+      <guid isPermaLink="true">https://gpu-demo-gallery.pages.dev/</guid>
+      <pubDate>Wed, 25 Nov 2026 04:31:48 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] AMD EPYC Zen 6 vs. Zen 1 Performance: 12.1x Geo Mean in Less Than 10 Years</title>
-      <link>https://www.phoronix.com/review/amd-epyc-9006-7601</link>
-      <guid isPermaLink="true">https://www.phoronix.com/review/amd-epyc-9006-7601</guid>
-      <pubDate>Tue, 24 Nov 2026 05:15:22 +0000</pubDate>
+      <title>[HN] Taking over US Treasury subdomains for $3 each</title>
+      <link>https://www.intruder.io/research/taking-over-us-treasury-subdomains-for-3-each</link>
+      <guid isPermaLink="true">https://www.intruder.io/research/taking-over-us-treasury-subdomains-for-3-each</guid>
+      <pubDate>Wed, 25 Nov 2026 04:27:55 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Drone Maps of Salvage Yards</title>
-      <link>https://salvageyarddrone.wordpress.com/</link>
-      <guid isPermaLink="true">https://salvageyarddrone.wordpress.com/</guid>
-      <pubDate>Tue, 24 Nov 2026 04:00:28 +0000</pubDate>
+      <title>[HN] Gemini refused to give me the lyrics to Twinkle Twinkle Little Star</title>
+      <link>https://www.comentr.com/technology/01M88DWQ0R4NCMYR17AFEWRG1F</link>
+      <guid isPermaLink="true">https://www.comentr.com/technology/01M88DWQ0R4NCMYR17AFEWRG1F</guid>
+      <pubDate>Wed, 25 Nov 2026 04:03:33 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Making a dumb TV just smart enough</title>
-      <link>https://qsantos.fr/2026/11/19/making-a-dumb-tv-just-smart-enough/</link>
-      <guid isPermaLink="true">https://qsantos.fr/2026/11/19/making-a-dumb-tv-just-smart-enough/</guid>
-      <pubDate>Tue, 24 Nov 2026 02:46:54 +0000</pubDate>
+      <title>[HN] Marginalia Search, Money, C++, Rust, AI, Stuff</title>
+      <link>https://www.marginalia.nu/log/a_141_marginalia_update/</link>
+      <guid isPermaLink="true">https://www.marginalia.nu/log/a_141_marginalia_update/</guid>
+      <pubDate>Wed, 25 Nov 2026 03:47:42 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Declare is a UI language for you and your AI</title>
-      <link>https://davidtemkin.github.io/declarelang/</link>
-      <guid isPermaLink="true">https://davidtemkin.github.io/declarelang/</guid>
-      <pubDate>Tue, 24 Nov 2026 02:36:56 +0000</pubDate>
+      <title>[HN] A faster algorithm for extracting hexadecimal digits of π</title>
+      <link>https://www.stylewarning.com/posts/faster-digit-extraction/</link>
+      <guid isPermaLink="true">https://www.stylewarning.com/posts/faster-digit-extraction/</guid>
+      <pubDate>Wed, 25 Nov 2026 03:28:42 +0000</pubDate>
     </item>
   </channel>
 </rss>
