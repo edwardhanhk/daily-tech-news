@@ -4,37 +4,37 @@
     <title>每日科技热帖</title>
     <link>https://github.com/edwardhanhk/daily-tech-news</link>
     <description>每日自动抓取 Hacker News 和 Reddit 科技热帖</description>
-    <lastBuildDate>Wed, 25 Nov 2026 07:36:57 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 26 Nov 2026 07:26:06 +0000</lastBuildDate>
     <generator>GitHub Actions + Python</generator>
     <item>
-      <title>[HN] Show HN: Old Nvidia and ATI tech demos, running again in the browser</title>
-      <link>https://gpu-demo-gallery.pages.dev/</link>
-      <guid isPermaLink="true">https://gpu-demo-gallery.pages.dev/</guid>
-      <pubDate>Wed, 25 Nov 2026 04:31:48 +0000</pubDate>
+      <title>[HN] Lions' Commentary on Unix: Why It Was Secretly Copied for 20 Years</title>
+      <link>https://fosscomics.com/posts/17.%20Lions%27%20Commentary%20on%20Unix/</link>
+      <guid isPermaLink="true">https://fosscomics.com/posts/17.%20Lions%27%20Commentary%20on%20Unix/</guid>
+      <pubDate>Thu, 26 Nov 2026 05:12:59 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Taking over US Treasury subdomains for $3 each</title>
-      <link>https://www.intruder.io/research/taking-over-us-treasury-subdomains-for-3-each</link>
-      <guid isPermaLink="true">https://www.intruder.io/research/taking-over-us-treasury-subdomains-for-3-each</guid>
-      <pubDate>Wed, 25 Nov 2026 04:27:55 +0000</pubDate>
+      <title>[HN] Qualcomm's Oryon 3 Reaches the Top</title>
+      <link>https://chipsandcheese.com/p/qualcomms-oryon-3-reaches-the-top</link>
+      <guid isPermaLink="true">https://chipsandcheese.com/p/qualcomms-oryon-3-reaches-the-top</guid>
+      <pubDate>Thu, 26 Nov 2026 03:43:24 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Gemini refused to give me the lyrics to Twinkle Twinkle Little Star</title>
-      <link>https://www.comentr.com/technology/01M88DWQ0R4NCMYR17AFEWRG1F</link>
-      <guid isPermaLink="true">https://www.comentr.com/technology/01M88DWQ0R4NCMYR17AFEWRG1F</guid>
-      <pubDate>Wed, 25 Nov 2026 04:03:33 +0000</pubDate>
+      <title>[HN] OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster</title>
+      <link>https://twitter.com/thsottiaux/status/2125784147889393806</link>
+      <guid isPermaLink="true">https://twitter.com/thsottiaux/status/2125784147889393806</guid>
+      <pubDate>Thu, 26 Nov 2026 03:36:58 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Marginalia Search, Money, C++, Rust, AI, Stuff</title>
-      <link>https://www.marginalia.nu/log/a_141_marginalia_update/</link>
-      <guid isPermaLink="true">https://www.marginalia.nu/log/a_141_marginalia_update/</guid>
-      <pubDate>Wed, 25 Nov 2026 03:47:42 +0000</pubDate>
+      <title>[HN] Minipg: PostgreSQL as a Single Executable</title>
+      <link>https://progrium.github.io/minipg/</link>
+      <guid isPermaLink="true">https://progrium.github.io/minipg/</guid>
+      <pubDate>Thu, 26 Nov 2026 03:00:48 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] A faster algorithm for extracting hexadecimal digits of π</title>
-      <link>https://www.stylewarning.com/posts/faster-digit-extraction/</link>
-      <guid isPermaLink="true">https://www.stylewarning.com/posts/faster-digit-extraction/</guid>
-      <pubDate>Wed, 25 Nov 2026 03:28:42 +0000</pubDate>
+      <title>[HN] Tell HN: Lots of Ask HNs again</title>
+      <link>https://news.ycombinator.com/item?id=50649864</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50649864</guid>
+      <pubDate>Thu, 26 Nov 2026 00:43:34 +0000</pubDate>
     </item>
   </channel>
 </rss>
