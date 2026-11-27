@@ -4,37 +4,37 @@
     <title>每日科技热帖</title>
     <link>https://github.com/edwardhanhk/daily-tech-news</link>
     <description>每日自动抓取 Hacker News 和 Reddit 科技热帖</description>
-    <lastBuildDate>Thu, 26 Nov 2026 07:26:06 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 07:23:05 +0000</lastBuildDate>
     <generator>GitHub Actions + Python</generator>
     <item>
-      <title>[HN] Lions' Commentary on Unix: Why It Was Secretly Copied for 20 Years</title>
-      <link>https://fosscomics.com/posts/17.%20Lions%27%20Commentary%20on%20Unix/</link>
-      <guid isPermaLink="true">https://fosscomics.com/posts/17.%20Lions%27%20Commentary%20on%20Unix/</guid>
-      <pubDate>Thu, 26 Nov 2026 05:12:59 +0000</pubDate>
+      <title>[HN] Ladybird browser's first downloadable alpha is surprisingly capable</title>
+      <link>https://arstechnica.com/gadgets/2026/11/ladybirds-new-alpha-shows-theres-life-beyond-chromium/</link>
+      <guid isPermaLink="true">https://arstechnica.com/gadgets/2026/11/ladybirds-new-alpha-shows-theres-life-beyond-chromium/</guid>
+      <pubDate>Fri, 27 Nov 2026 06:53:52 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Qualcomm's Oryon 3 Reaches the Top</title>
-      <link>https://chipsandcheese.com/p/qualcomms-oryon-3-reaches-the-top</link>
-      <guid isPermaLink="true">https://chipsandcheese.com/p/qualcomms-oryon-3-reaches-the-top</guid>
-      <pubDate>Thu, 26 Nov 2026 03:43:24 +0000</pubDate>
+      <title>[HN] The group chat where your AI talks behind your back</title>
+      <link>https://construct22.com/</link>
+      <guid isPermaLink="true">https://construct22.com/</guid>
+      <pubDate>Fri, 27 Nov 2026 06:44:34 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster</title>
-      <link>https://twitter.com/thsottiaux/status/2125784147889393806</link>
-      <guid isPermaLink="true">https://twitter.com/thsottiaux/status/2125784147889393806</guid>
-      <pubDate>Thu, 26 Nov 2026 03:36:58 +0000</pubDate>
+      <title>[HN] The need for a formally verifiable mainstream programming language</title>
+      <link>https://blainehansen.me/post/mainstream-verifiable-language/</link>
+      <guid isPermaLink="true">https://blainehansen.me/post/mainstream-verifiable-language/</guid>
+      <pubDate>Fri, 27 Nov 2026 05:22:06 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Minipg: PostgreSQL as a Single Executable</title>
-      <link>https://progrium.github.io/minipg/</link>
-      <guid isPermaLink="true">https://progrium.github.io/minipg/</guid>
-      <pubDate>Thu, 26 Nov 2026 03:00:48 +0000</pubDate>
+      <title>[HN] &quot;What's Claude's Fursona?&quot; and Other Questions</title>
+      <link>https://herecomesthemoon.net/2026/11/whats-claudes-fursona/</link>
+      <guid isPermaLink="true">https://herecomesthemoon.net/2026/11/whats-claudes-fursona/</guid>
+      <pubDate>Fri, 27 Nov 2026 04:56:18 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Tell HN: Lots of Ask HNs again</title>
-      <link>https://news.ycombinator.com/item?id=50649864</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50649864</guid>
-      <pubDate>Thu, 26 Nov 2026 00:43:34 +0000</pubDate>
+      <title>[HN] The Cutthroat Business of Shipwrecks</title>
+      <link>https://daily.jstor.org/the-cutthroat-business-of-shipwrecks/</link>
+      <guid isPermaLink="true">https://daily.jstor.org/the-cutthroat-business-of-shipwrecks/</guid>
+      <pubDate>Fri, 27 Nov 2026 01:21:49 +0000</pubDate>
     </item>
   </channel>
 </rss>
