@@ -4,37 +4,37 @@
     <title>每日科技热帖</title>
     <link>https://github.com/edwardhanhk/daily-tech-news</link>
     <description>每日自动抓取 Hacker News 和 Reddit 科技热帖</description>
-    <lastBuildDate>Fri, 27 Nov 2026 07:23:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 06:54:18 +0000</lastBuildDate>
     <generator>GitHub Actions + Python</generator>
     <item>
-      <title>[HN] Ladybird browser's first downloadable alpha is surprisingly capable</title>
-      <link>https://arstechnica.com/gadgets/2026/11/ladybirds-new-alpha-shows-theres-life-beyond-chromium/</link>
-      <guid isPermaLink="true">https://arstechnica.com/gadgets/2026/11/ladybirds-new-alpha-shows-theres-life-beyond-chromium/</guid>
-      <pubDate>Fri, 27 Nov 2026 06:53:52 +0000</pubDate>
+      <title>[HN] Unkernel: Real Linux kernel, compiled to WebAssembly</title>
+      <link>https://unkernel.dev</link>
+      <guid isPermaLink="true">https://unkernel.dev</guid>
+      <pubDate>Sat, 28 Nov 2026 03:19:20 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] The group chat where your AI talks behind your back</title>
-      <link>https://construct22.com/</link>
-      <guid isPermaLink="true">https://construct22.com/</guid>
-      <pubDate>Fri, 27 Nov 2026 06:44:34 +0000</pubDate>
+      <title>[HN] Atari Homebrew Awards Cancelled</title>
+      <link>https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/</link>
+      <guid isPermaLink="true">https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/</guid>
+      <pubDate>Sat, 28 Nov 2026 02:03:25 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] The need for a formally verifiable mainstream programming language</title>
-      <link>https://blainehansen.me/post/mainstream-verifiable-language/</link>
-      <guid isPermaLink="true">https://blainehansen.me/post/mainstream-verifiable-language/</guid>
-      <pubDate>Fri, 27 Nov 2026 05:22:06 +0000</pubDate>
+      <title>[HN] Woman evicted after landlord's AI assistant told her she could delay rent</title>
+      <link>https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai</link>
+      <guid isPermaLink="true">https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai</guid>
+      <pubDate>Sat, 28 Nov 2026 01:32:56 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] &quot;What's Claude's Fursona?&quot; and Other Questions</title>
-      <link>https://herecomesthemoon.net/2026/11/whats-claudes-fursona/</link>
-      <guid isPermaLink="true">https://herecomesthemoon.net/2026/11/whats-claudes-fursona/</guid>
-      <pubDate>Fri, 27 Nov 2026 04:56:18 +0000</pubDate>
+      <title>[HN] Google's DeepCrossAttention achieves comparable model quality up to 3x faster</title>
+      <link>https://research.google/blog/supercharging-transformer-residual-connections/</link>
+      <guid isPermaLink="true">https://research.google/blog/supercharging-transformer-residual-connections/</guid>
+      <pubDate>Fri, 27 Nov 2026 23:06:29 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] The Cutthroat Business of Shipwrecks</title>
-      <link>https://daily.jstor.org/the-cutthroat-business-of-shipwrecks/</link>
-      <guid isPermaLink="true">https://daily.jstor.org/the-cutthroat-business-of-shipwrecks/</guid>
-      <pubDate>Fri, 27 Nov 2026 01:21:49 +0000</pubDate>
+      <title>[HN] Tabernetes: A Kubernetes cluster whose nodes are browser tabs</title>
+      <link>https://tabernet.es/</link>
+      <guid isPermaLink="true">https://tabernet.es/</guid>
+      <pubDate>Fri, 27 Nov 2026 23:00:30 +0000</pubDate>
     </item>
   </channel>
 </rss>
