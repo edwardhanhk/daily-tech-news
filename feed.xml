@@ -4,37 +4,37 @@
     <title>每日科技热帖</title>
     <link>https://github.com/edwardhanhk/daily-tech-news</link>
     <description>每日自动抓取 Hacker News 和 Reddit 科技热帖</description>
-    <lastBuildDate>Sat, 28 Nov 2026 06:54:18 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:18:16 +0000</lastBuildDate>
     <generator>GitHub Actions + Python</generator>
     <item>
-      <title>[HN] Unkernel: Real Linux kernel, compiled to WebAssembly</title>
-      <link>https://unkernel.dev</link>
-      <guid isPermaLink="true">https://unkernel.dev</guid>
-      <pubDate>Sat, 28 Nov 2026 03:19:20 +0000</pubDate>
+      <title>[HN] Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]</title>
+      <link>http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf</link>
+      <guid isPermaLink="true">http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf</guid>
+      <pubDate>Sun, 29 Nov 2026 05:43:28 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Atari Homebrew Awards Cancelled</title>
-      <link>https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/</link>
-      <guid isPermaLink="true">https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/</guid>
-      <pubDate>Sat, 28 Nov 2026 02:03:25 +0000</pubDate>
+      <title>[HN] An Update from Lapham's Quarterly</title>
+      <link>https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next</link>
+      <guid isPermaLink="true">https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next</guid>
+      <pubDate>Sun, 29 Nov 2026 05:08:56 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Woman evicted after landlord's AI assistant told her she could delay rent</title>
-      <link>https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai</link>
-      <guid isPermaLink="true">https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai</guid>
-      <pubDate>Sat, 28 Nov 2026 01:32:56 +0000</pubDate>
+      <title>[HN] Show HN: RK3588 QEMU emulator running unmodified Armbian images</title>
+      <link>https://github.com/petabyt/clanker-rkqemu</link>
+      <guid isPermaLink="true">https://github.com/petabyt/clanker-rkqemu</guid>
+      <pubDate>Sun, 29 Nov 2026 04:52:21 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Google's DeepCrossAttention achieves comparable model quality up to 3x faster</title>
-      <link>https://research.google/blog/supercharging-transformer-residual-connections/</link>
-      <guid isPermaLink="true">https://research.google/blog/supercharging-transformer-residual-connections/</guid>
-      <pubDate>Fri, 27 Nov 2026 23:06:29 +0000</pubDate>
+      <title>[HN] Show HN: Interactive model benchmarks from routing real development work</title>
+      <link>https://oreshkin-model-atlas.cybertest.workers.dev/</link>
+      <guid isPermaLink="true">https://oreshkin-model-atlas.cybertest.workers.dev/</guid>
+      <pubDate>Sun, 29 Nov 2026 04:07:39 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Tabernetes: A Kubernetes cluster whose nodes are browser tabs</title>
-      <link>https://tabernet.es/</link>
-      <guid isPermaLink="true">https://tabernet.es/</guid>
-      <pubDate>Fri, 27 Nov 2026 23:00:30 +0000</pubDate>
+      <title>[HN] Hacker Laws</title>
+      <link>https://github.com/dwmkerr/hacker-laws</link>
+      <guid isPermaLink="true">https://github.com/dwmkerr/hacker-laws</guid>
+      <pubDate>Sun, 29 Nov 2026 03:42:13 +0000</pubDate>
     </item>
   </channel>
 </rss>
