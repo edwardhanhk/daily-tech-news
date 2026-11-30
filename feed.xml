@@ -4,37 +4,37 @@
     <title>每日科技热帖</title>
     <link>https://github.com/edwardhanhk/daily-tech-news</link>
     <description>每日自动抓取 Hacker News 和 Reddit 科技热帖</description>
-    <lastBuildDate>Sun, 29 Nov 2026 06:18:16 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 06:58:41 +0000</lastBuildDate>
     <generator>GitHub Actions + Python</generator>
     <item>
-      <title>[HN] Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]</title>
-      <link>http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf</link>
-      <guid isPermaLink="true">http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf</guid>
-      <pubDate>Sun, 29 Nov 2026 05:43:28 +0000</pubDate>
+      <title>[HN] Emulator for Symbolics XL-1200 Lisp machine</title>
+      <link>https://unya.github.io/xl1200-emu/</link>
+      <guid isPermaLink="true">https://unya.github.io/xl1200-emu/</guid>
+      <pubDate>Mon, 30 Nov 2026 04:17:15 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] An Update from Lapham's Quarterly</title>
-      <link>https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next</link>
-      <guid isPermaLink="true">https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next</guid>
-      <pubDate>Sun, 29 Nov 2026 05:08:56 +0000</pubDate>
+      <title>[HN] Sudoku's Hidden Rule</title>
+      <link>https://cyrusjavan.com/posts/solving-with-uniqueness/</link>
+      <guid isPermaLink="true">https://cyrusjavan.com/posts/solving-with-uniqueness/</guid>
+      <pubDate>Mon, 30 Nov 2026 03:49:48 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Show HN: RK3588 QEMU emulator running unmodified Armbian images</title>
-      <link>https://github.com/petabyt/clanker-rkqemu</link>
-      <guid isPermaLink="true">https://github.com/petabyt/clanker-rkqemu</guid>
-      <pubDate>Sun, 29 Nov 2026 04:52:21 +0000</pubDate>
+      <title>[HN] Lessons from Charlie Munger's Harvard School Commencement Speech</title>
+      <link>https://www.umr.io/blog/charlie-munger-harvard-speech</link>
+      <guid isPermaLink="true">https://www.umr.io/blog/charlie-munger-harvard-speech</guid>
+      <pubDate>Mon, 30 Nov 2026 01:40:11 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Show HN: Interactive model benchmarks from routing real development work</title>
-      <link>https://oreshkin-model-atlas.cybertest.workers.dev/</link>
-      <guid isPermaLink="true">https://oreshkin-model-atlas.cybertest.workers.dev/</guid>
-      <pubDate>Sun, 29 Nov 2026 04:07:39 +0000</pubDate>
+      <title>[HN] Looped Models are Fast Multi-Token Predictors</title>
+      <link>https://arxiv.org/abs/2611.33896</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.33896</guid>
+      <pubDate>Mon, 30 Nov 2026 01:08:47 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Hacker Laws</title>
-      <link>https://github.com/dwmkerr/hacker-laws</link>
-      <guid isPermaLink="true">https://github.com/dwmkerr/hacker-laws</guid>
-      <pubDate>Sun, 29 Nov 2026 03:42:13 +0000</pubDate>
+      <title>[HN] Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4</title>
+      <link>https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4</link>
+      <guid isPermaLink="true">https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4</guid>
+      <pubDate>Mon, 30 Nov 2026 00:53:27 +0000</pubDate>
     </item>
   </channel>
 </rss>
