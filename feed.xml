@@ -4,37 +4,37 @@
     <title>每日科技热帖</title>
     <link>https://github.com/edwardhanhk/daily-tech-news</link>
     <description>每日自动抓取 Hacker News 和 Reddit 科技热帖</description>
-    <lastBuildDate>Mon, 30 Nov 2026 06:58:41 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:58:37 +0000</lastBuildDate>
     <generator>GitHub Actions + Python</generator>
     <item>
-      <title>[HN] Emulator for Symbolics XL-1200 Lisp machine</title>
-      <link>https://unya.github.io/xl1200-emu/</link>
-      <guid isPermaLink="true">https://unya.github.io/xl1200-emu/</guid>
-      <pubDate>Mon, 30 Nov 2026 04:17:15 +0000</pubDate>
+      <title>[HN] Micromorts – visualizing your chances of dying doing everyday activities</title>
+      <link>https://hugo0.com/micromorts</link>
+      <guid isPermaLink="true">https://hugo0.com/micromorts</guid>
+      <pubDate>Tue, 01 Dec 2026 14:13:59 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Sudoku's Hidden Rule</title>
-      <link>https://cyrusjavan.com/posts/solving-with-uniqueness/</link>
-      <guid isPermaLink="true">https://cyrusjavan.com/posts/solving-with-uniqueness/</guid>
-      <pubDate>Mon, 30 Nov 2026 03:49:48 +0000</pubDate>
+      <title>[HN] Advent of Code 2026</title>
+      <link>https://adventofcode.com/2026</link>
+      <guid isPermaLink="true">https://adventofcode.com/2026</guid>
+      <pubDate>Tue, 01 Dec 2026 13:47:57 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Lessons from Charlie Munger's Harvard School Commencement Speech</title>
-      <link>https://www.umr.io/blog/charlie-munger-harvard-speech</link>
-      <guid isPermaLink="true">https://www.umr.io/blog/charlie-munger-harvard-speech</guid>
-      <pubDate>Mon, 30 Nov 2026 01:40:11 +0000</pubDate>
+      <title>[HN] Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad</title>
+      <link>https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/</link>
+      <guid isPermaLink="true">https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/</guid>
+      <pubDate>Tue, 01 Dec 2026 13:36:15 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Looped Models are Fast Multi-Token Predictors</title>
-      <link>https://arxiv.org/abs/2611.33896</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.33896</guid>
-      <pubDate>Mon, 30 Nov 2026 01:08:47 +0000</pubDate>
+      <title>[HN] Squashfs: Fix a lot of AI issues and AI style issues</title>
+      <link>https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html</link>
+      <guid isPermaLink="true">https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html</guid>
+      <pubDate>Tue, 01 Dec 2026 12:13:00 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4</title>
-      <link>https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4</link>
-      <guid isPermaLink="true">https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4</guid>
-      <pubDate>Mon, 30 Nov 2026 00:53:27 +0000</pubDate>
+      <title>[HN] Baggins End</title>
+      <link>https://www.bagginsend.net/</link>
+      <guid isPermaLink="true">https://www.bagginsend.net/</guid>
+      <pubDate>Tue, 01 Dec 2026 11:48:09 +0000</pubDate>
     </item>
   </channel>
 </rss>
