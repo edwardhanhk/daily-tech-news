@@ -4,37 +4,37 @@
     <title>每日科技热帖</title>
     <link>https://github.com/edwardhanhk/daily-tech-news</link>
     <description>每日自动抓取 Hacker News 和 Reddit 科技热帖</description>
-    <lastBuildDate>Tue, 01 Dec 2026 14:58:37 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:41:32 +0000</lastBuildDate>
     <generator>GitHub Actions + Python</generator>
     <item>
-      <title>[HN] Micromorts – visualizing your chances of dying doing everyday activities</title>
-      <link>https://hugo0.com/micromorts</link>
-      <guid isPermaLink="true">https://hugo0.com/micromorts</guid>
-      <pubDate>Tue, 01 Dec 2026 14:13:59 +0000</pubDate>
+      <title>[HN] How we secure Figma's multiplayer agent platform</title>
+      <link>https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/</link>
+      <guid isPermaLink="true">https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/</guid>
+      <pubDate>Wed, 02 Dec 2026 20:11:39 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Advent of Code 2026</title>
-      <link>https://adventofcode.com/2026</link>
-      <guid isPermaLink="true">https://adventofcode.com/2026</guid>
-      <pubDate>Tue, 01 Dec 2026 13:47:57 +0000</pubDate>
+      <title>[HN] What to Make of the NSA Advisory</title>
+      <link>https://words.filippo.io/nsa-advisory/</link>
+      <guid isPermaLink="true">https://words.filippo.io/nsa-advisory/</guid>
+      <pubDate>Wed, 02 Dec 2026 19:24:41 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad</title>
-      <link>https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/</link>
-      <guid isPermaLink="true">https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/</guid>
-      <pubDate>Tue, 01 Dec 2026 13:36:15 +0000</pubDate>
+      <title>[HN] Truss: A programming language optimized for agent-written software</title>
+      <link>https://github.com/finiteloop/truss</link>
+      <guid isPermaLink="true">https://github.com/finiteloop/truss</guid>
+      <pubDate>Wed, 02 Dec 2026 18:51:35 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Squashfs: Fix a lot of AI issues and AI style issues</title>
-      <link>https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html</link>
-      <guid isPermaLink="true">https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html</guid>
-      <pubDate>Tue, 01 Dec 2026 12:13:00 +0000</pubDate>
+      <title>[HN] NPM crossed 1T monthly downloads in September</title>
+      <link>https://jonchurch.com/npm-global-trend/</link>
+      <guid isPermaLink="true">https://jonchurch.com/npm-global-trend/</guid>
+      <pubDate>Wed, 02 Dec 2026 18:45:29 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Baggins End</title>
-      <link>https://www.bagginsend.net/</link>
-      <guid isPermaLink="true">https://www.bagginsend.net/</guid>
-      <pubDate>Tue, 01 Dec 2026 11:48:09 +0000</pubDate>
+      <title>[HN] Zig gets improved float parser/formatter</title>
+      <link>https://codeberg.org/ziglang/zig/pulls/37793</link>
+      <guid isPermaLink="true">https://codeberg.org/ziglang/zig/pulls/37793</guid>
+      <pubDate>Wed, 02 Dec 2026 18:42:21 +0000</pubDate>
     </item>
   </channel>
 </rss>
