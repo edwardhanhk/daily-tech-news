@@ -4,37 +4,37 @@
     <title>每日科技热帖</title>
     <link>https://github.com/edwardhanhk/daily-tech-news</link>
     <description>每日自动抓取 Hacker News 和 Reddit 科技热帖</description>
-    <lastBuildDate>Wed, 02 Dec 2026 20:41:32 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:18:20 +0000</lastBuildDate>
     <generator>GitHub Actions + Python</generator>
     <item>
-      <title>[HN] How we secure Figma's multiplayer agent platform</title>
-      <link>https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/</link>
-      <guid isPermaLink="true">https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/</guid>
-      <pubDate>Wed, 02 Dec 2026 20:11:39 +0000</pubDate>
+      <title>[HN] Video-rate wavefront capture and replay: toward holographic telepresence</title>
+      <link>https://www.oejournal.org/oea/article/doi/10.29026/oea.2026.260001</link>
+      <guid isPermaLink="true">https://www.oejournal.org/oea/article/doi/10.29026/oea.2026.260001</guid>
+      <pubDate>Thu, 03 Dec 2026 22:22:58 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] What to Make of the NSA Advisory</title>
-      <link>https://words.filippo.io/nsa-advisory/</link>
-      <guid isPermaLink="true">https://words.filippo.io/nsa-advisory/</guid>
-      <pubDate>Wed, 02 Dec 2026 19:24:41 +0000</pubDate>
+      <title>[HN] How I Stopped Dreading 9000-Line PRs and Remain the Engineer</title>
+      <link>https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer</link>
+      <guid isPermaLink="true">https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer</guid>
+      <pubDate>Thu, 03 Dec 2026 21:45:42 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Truss: A programming language optimized for agent-written software</title>
-      <link>https://github.com/finiteloop/truss</link>
-      <guid isPermaLink="true">https://github.com/finiteloop/truss</guid>
-      <pubDate>Wed, 02 Dec 2026 18:51:35 +0000</pubDate>
+      <title>[HN] macOS 27.3: New &quot;Accessibility&quot; Permission Warning Is Beyond Ridiculous</title>
+      <link>https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/</link>
+      <guid isPermaLink="true">https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/</guid>
+      <pubDate>Thu, 03 Dec 2026 21:41:18 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] NPM crossed 1T monthly downloads in September</title>
-      <link>https://jonchurch.com/npm-global-trend/</link>
-      <guid isPermaLink="true">https://jonchurch.com/npm-global-trend/</guid>
-      <pubDate>Wed, 02 Dec 2026 18:45:29 +0000</pubDate>
+      <title>[HN] Honeypots that hack the hacking agent back</title>
+      <link>https://github.com/NebuSec/ArtexPot</link>
+      <guid isPermaLink="true">https://github.com/NebuSec/ArtexPot</guid>
+      <pubDate>Thu, 03 Dec 2026 21:20:34 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Zig gets improved float parser/formatter</title>
-      <link>https://codeberg.org/ziglang/zig/pulls/37793</link>
-      <guid isPermaLink="true">https://codeberg.org/ziglang/zig/pulls/37793</guid>
-      <pubDate>Wed, 02 Dec 2026 18:42:21 +0000</pubDate>
+      <title>[HN] Redmond WA Police secretly implemented AI mass surveillance</title>
+      <link>https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/</link>
+      <guid isPermaLink="true">https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/</guid>
+      <pubDate>Thu, 03 Dec 2026 20:58:47 +0000</pubDate>
     </item>
   </channel>
 </rss>
