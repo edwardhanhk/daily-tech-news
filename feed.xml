@@ -4,37 +4,37 @@
     <title>每日科技热帖</title>
     <link>https://github.com/edwardhanhk/daily-tech-news</link>
     <description>每日自动抓取 Hacker News 和 Reddit 科技热帖</description>
-    <lastBuildDate>Fri, 04 Dec 2026 00:18:20 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 06:41:47 +0000</lastBuildDate>
     <generator>GitHub Actions + Python</generator>
     <item>
-      <title>[HN] Video-rate wavefront capture and replay: toward holographic telepresence</title>
-      <link>https://www.oejournal.org/oea/article/doi/10.29026/oea.2026.260001</link>
-      <guid isPermaLink="true">https://www.oejournal.org/oea/article/doi/10.29026/oea.2026.260001</guid>
-      <pubDate>Thu, 03 Dec 2026 22:22:58 +0000</pubDate>
+      <title>[HN] Pipedream Cybersecurity Incident</title>
+      <link>https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE</link>
+      <guid isPermaLink="true">https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE</guid>
+      <pubDate>Sat, 05 Dec 2026 05:43:42 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] How I Stopped Dreading 9000-Line PRs and Remain the Engineer</title>
-      <link>https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer</link>
-      <guid isPermaLink="true">https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer</guid>
-      <pubDate>Thu, 03 Dec 2026 21:45:42 +0000</pubDate>
+      <title>[HN] BetterSPICE is a free, open-source SPICE circuit simulator</title>
+      <link>https://bspicesim.com/</link>
+      <guid isPermaLink="true">https://bspicesim.com/</guid>
+      <pubDate>Sat, 05 Dec 2026 04:52:49 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] macOS 27.3: New &quot;Accessibility&quot; Permission Warning Is Beyond Ridiculous</title>
-      <link>https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/</link>
-      <guid isPermaLink="true">https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/</guid>
-      <pubDate>Thu, 03 Dec 2026 21:41:18 +0000</pubDate>
+      <title>[HN] What broke when I enabled PQC for Git and SSH</title>
+      <link>https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f</link>
+      <guid isPermaLink="true">https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f</guid>
+      <pubDate>Sat, 05 Dec 2026 04:34:53 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Honeypots that hack the hacking agent back</title>
-      <link>https://github.com/NebuSec/ArtexPot</link>
-      <guid isPermaLink="true">https://github.com/NebuSec/ArtexPot</guid>
-      <pubDate>Thu, 03 Dec 2026 21:20:34 +0000</pubDate>
+      <title>[HN] Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert</title>
+      <link>https://www.triplebit.org/blog/pqc-2026-caddy/</link>
+      <guid isPermaLink="true">https://www.triplebit.org/blog/pqc-2026-caddy/</guid>
+      <pubDate>Sat, 05 Dec 2026 02:33:21 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Redmond WA Police secretly implemented AI mass surveillance</title>
-      <link>https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/</link>
-      <guid isPermaLink="true">https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/</guid>
-      <pubDate>Thu, 03 Dec 2026 20:58:47 +0000</pubDate>
+      <title>[HN] OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]</title>
+      <link>https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf</link>
+      <guid isPermaLink="true">https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf</guid>
+      <pubDate>Sat, 05 Dec 2026 01:56:13 +0000</pubDate>
     </item>
   </channel>
 </rss>
