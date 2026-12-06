@@ -4,37 +4,37 @@
     <title>每日科技热帖</title>
     <link>https://github.com/edwardhanhk/daily-tech-news</link>
     <description>每日自动抓取 Hacker News 和 Reddit 科技热帖</description>
-    <lastBuildDate>Sat, 05 Dec 2026 06:41:47 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 06:28:54 +0000</lastBuildDate>
     <generator>GitHub Actions + Python</generator>
     <item>
-      <title>[HN] Pipedream Cybersecurity Incident</title>
-      <link>https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE</link>
-      <guid isPermaLink="true">https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE</guid>
-      <pubDate>Sat, 05 Dec 2026 05:43:42 +0000</pubDate>
+      <title>[HN] OpenSSH adds support for composite ML-DSA 87 / ECDSA p384</title>
+      <link>https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94</link>
+      <guid isPermaLink="true">https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94</guid>
+      <pubDate>Sun, 06 Dec 2026 05:37:18 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] BetterSPICE is a free, open-source SPICE circuit simulator</title>
-      <link>https://bspicesim.com/</link>
-      <guid isPermaLink="true">https://bspicesim.com/</guid>
-      <pubDate>Sat, 05 Dec 2026 04:52:49 +0000</pubDate>
+      <title>[HN] A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto</title>
+      <link>https://polyproto.org/blog/2026/12/04/pqc-situation/</link>
+      <guid isPermaLink="true">https://polyproto.org/blog/2026/12/04/pqc-situation/</guid>
+      <pubDate>Sun, 06 Dec 2026 05:32:56 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] What broke when I enabled PQC for Git and SSH</title>
-      <link>https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f</link>
-      <guid isPermaLink="true">https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f</guid>
-      <pubDate>Sat, 05 Dec 2026 04:34:53 +0000</pubDate>
+      <title>[HN] Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)</title>
+      <link>https://github.com/csa7mdm/a2a-gateway</link>
+      <guid isPermaLink="true">https://github.com/csa7mdm/a2a-gateway</guid>
+      <pubDate>Sun, 06 Dec 2026 05:17:00 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert</title>
-      <link>https://www.triplebit.org/blog/pqc-2026-caddy/</link>
-      <guid isPermaLink="true">https://www.triplebit.org/blog/pqc-2026-caddy/</guid>
-      <pubDate>Sat, 05 Dec 2026 02:33:21 +0000</pubDate>
+      <title>[HN] Pioneer Head Unit Animations</title>
+      <link>https://github.com/youxufkhan/carozerra</link>
+      <guid isPermaLink="true">https://github.com/youxufkhan/carozerra</guid>
+      <pubDate>Sun, 06 Dec 2026 05:08:43 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]</title>
-      <link>https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf</link>
-      <guid isPermaLink="true">https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf</guid>
-      <pubDate>Sat, 05 Dec 2026 01:56:13 +0000</pubDate>
+      <title>[HN] New York court bars Kalshi from offering sports bets to users under 21</title>
+      <link>https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/</link>
+      <guid isPermaLink="true">https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/</guid>
+      <pubDate>Sun, 06 Dec 2026 04:38:39 +0000</pubDate>
     </item>
   </channel>
 </rss>
