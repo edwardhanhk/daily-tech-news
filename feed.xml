@@ -4,37 +4,37 @@
     <title>每日科技热帖</title>
     <link>https://github.com/edwardhanhk/daily-tech-news</link>
     <description>每日自动抓取 Hacker News 和 Reddit 科技热帖</description>
-    <lastBuildDate>Sun, 06 Dec 2026 06:28:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:58:14 +0000</lastBuildDate>
     <generator>GitHub Actions + Python</generator>
     <item>
-      <title>[HN] OpenSSH adds support for composite ML-DSA 87 / ECDSA p384</title>
-      <link>https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94</link>
-      <guid isPermaLink="true">https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94</guid>
-      <pubDate>Sun, 06 Dec 2026 05:37:18 +0000</pubDate>
+      <title>[HN] A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit</title>
+      <link>https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246</link>
+      <guid isPermaLink="true">https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246</guid>
+      <pubDate>Mon, 07 Dec 2026 03:57:18 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto</title>
-      <link>https://polyproto.org/blog/2026/12/04/pqc-situation/</link>
-      <guid isPermaLink="true">https://polyproto.org/blog/2026/12/04/pqc-situation/</guid>
-      <pubDate>Sun, 06 Dec 2026 05:32:56 +0000</pubDate>
+      <title>[HN] Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single &lt;pre&gt;</title>
+      <link>https://chetaslua.github.io/pelican-ride/</link>
+      <guid isPermaLink="true">https://chetaslua.github.io/pelican-ride/</guid>
+      <pubDate>Mon, 07 Dec 2026 03:41:28 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)</title>
-      <link>https://github.com/csa7mdm/a2a-gateway</link>
-      <guid isPermaLink="true">https://github.com/csa7mdm/a2a-gateway</guid>
-      <pubDate>Sun, 06 Dec 2026 05:17:00 +0000</pubDate>
+      <title>[HN] FreeCAD 26.3 released, moving to three releases a year</title>
+      <link>https://github.com/FreeCAD/FreeCAD/releases/tag/26.3</link>
+      <guid isPermaLink="true">https://github.com/FreeCAD/FreeCAD/releases/tag/26.3</guid>
+      <pubDate>Mon, 07 Dec 2026 03:31:52 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Pioneer Head Unit Animations</title>
-      <link>https://github.com/youxufkhan/carozerra</link>
-      <guid isPermaLink="true">https://github.com/youxufkhan/carozerra</guid>
-      <pubDate>Sun, 06 Dec 2026 05:08:43 +0000</pubDate>
+      <title>[HN] I spent $715 trying to claim the Pangram bounty using the LessWrong corpus</title>
+      <link>https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the</link>
+      <guid isPermaLink="true">https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the</guid>
+      <pubDate>Mon, 07 Dec 2026 03:19:31 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] New York court bars Kalshi from offering sports bets to users under 21</title>
-      <link>https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/</link>
-      <guid isPermaLink="true">https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/</guid>
-      <pubDate>Sun, 06 Dec 2026 04:38:39 +0000</pubDate>
+      <title>[HN] Sovereign Agents: The Pathway to Irreversible Loss of Control</title>
+      <link>https://www.cnas.org/publications/reports/sovereign-agents</link>
+      <guid isPermaLink="true">https://www.cnas.org/publications/reports/sovereign-agents</guid>
+      <pubDate>Mon, 07 Dec 2026 03:10:45 +0000</pubDate>
     </item>
   </channel>
 </rss>
