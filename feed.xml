@@ -4,37 +4,37 @@
     <title>每日科技热帖</title>
     <link>https://github.com/edwardhanhk/daily-tech-news</link>
     <description>每日自动抓取 Hacker News 和 Reddit 科技热帖</description>
-    <lastBuildDate>Mon, 07 Dec 2026 06:58:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 10:16:44 +0000</lastBuildDate>
     <generator>GitHub Actions + Python</generator>
     <item>
-      <title>[HN] A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit</title>
-      <link>https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246</link>
-      <guid isPermaLink="true">https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246</guid>
-      <pubDate>Mon, 07 Dec 2026 03:57:18 +0000</pubDate>
+      <title>[HN] Ten years ago I asked HN for help</title>
+      <link>https://news.ycombinator.com/item?id=50805617</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50805617</guid>
+      <pubDate>Tue, 08 Dec 2026 08:17:34 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single &lt;pre&gt;</title>
-      <link>https://chetaslua.github.io/pelican-ride/</link>
-      <guid isPermaLink="true">https://chetaslua.github.io/pelican-ride/</guid>
-      <pubDate>Mon, 07 Dec 2026 03:41:28 +0000</pubDate>
+      <title>[HN] Zeit AI (YC S24) is hiring a product engineer (London)</title>
+      <link>https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593</link>
+      <guid isPermaLink="true">https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593</guid>
+      <pubDate>Tue, 08 Dec 2026 07:00:38 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] FreeCAD 26.3 released, moving to three releases a year</title>
-      <link>https://github.com/FreeCAD/FreeCAD/releases/tag/26.3</link>
-      <guid isPermaLink="true">https://github.com/FreeCAD/FreeCAD/releases/tag/26.3</guid>
-      <pubDate>Mon, 07 Dec 2026 03:31:52 +0000</pubDate>
+      <title>[HN] Neural Deformable Optimizer: a learned iterative solver for cloth simulation</title>
+      <link>https://zhoujingyu.com/nedo/</link>
+      <guid isPermaLink="true">https://zhoujingyu.com/nedo/</guid>
+      <pubDate>Tue, 08 Dec 2026 02:03:23 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] I spent $715 trying to claim the Pangram bounty using the LessWrong corpus</title>
-      <link>https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the</link>
-      <guid isPermaLink="true">https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the</guid>
-      <pubDate>Mon, 07 Dec 2026 03:19:31 +0000</pubDate>
+      <title>[HN] Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'</title>
+      <link>https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/</guid>
+      <pubDate>Tue, 08 Dec 2026 01:43:08 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Sovereign Agents: The Pathway to Irreversible Loss of Control</title>
-      <link>https://www.cnas.org/publications/reports/sovereign-agents</link>
-      <guid isPermaLink="true">https://www.cnas.org/publications/reports/sovereign-agents</guid>
-      <pubDate>Mon, 07 Dec 2026 03:10:45 +0000</pubDate>
+      <title>[HN] Finding a zero-day RCE in Zoom's custom video codec</title>
+      <link>https://mrbruh.com/zoom/</link>
+      <guid isPermaLink="true">https://mrbruh.com/zoom/</guid>
+      <pubDate>Tue, 08 Dec 2026 01:32:55 +0000</pubDate>
     </item>
   </channel>
 </rss>
