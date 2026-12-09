@@ -4,37 +4,37 @@
     <title>每日科技热帖</title>
     <link>https://github.com/edwardhanhk/daily-tech-news</link>
     <description>每日自动抓取 Hacker News 和 Reddit 科技热帖</description>
-    <lastBuildDate>Tue, 08 Dec 2026 10:16:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 10:19:26 +0000</lastBuildDate>
     <generator>GitHub Actions + Python</generator>
     <item>
-      <title>[HN] Ten years ago I asked HN for help</title>
-      <link>https://news.ycombinator.com/item?id=50805617</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50805617</guid>
-      <pubDate>Tue, 08 Dec 2026 08:17:34 +0000</pubDate>
+      <title>[HN] We Are All Playable Characters</title>
+      <link>https://asteriskmag.com/issues/16/we-are-all-playable-characters</link>
+      <guid isPermaLink="true">https://asteriskmag.com/issues/16/we-are-all-playable-characters</guid>
+      <pubDate>Wed, 09 Dec 2026 08:25:08 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Zeit AI (YC S24) is hiring a product engineer (London)</title>
-      <link>https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593</link>
-      <guid isPermaLink="true">https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593</guid>
-      <pubDate>Tue, 08 Dec 2026 07:00:38 +0000</pubDate>
+      <title>[HN] The Intel 8087 chip: logarithm algorithms</title>
+      <link>http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html</link>
+      <guid isPermaLink="true">http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html</guid>
+      <pubDate>Wed, 09 Dec 2026 06:28:47 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Neural Deformable Optimizer: a learned iterative solver for cloth simulation</title>
-      <link>https://zhoujingyu.com/nedo/</link>
-      <guid isPermaLink="true">https://zhoujingyu.com/nedo/</guid>
-      <pubDate>Tue, 08 Dec 2026 02:03:23 +0000</pubDate>
+      <title>[HN] Kodak Revives Microfilm for Long-Term Records Preservation</title>
+      <link>https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/</link>
+      <guid isPermaLink="true">https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/</guid>
+      <pubDate>Wed, 09 Dec 2026 05:08:06 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'</title>
-      <link>https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/</guid>
-      <pubDate>Tue, 08 Dec 2026 01:43:08 +0000</pubDate>
+      <title>[HN] Daemonless.io: Over 160 native FreeBSD OCI containers</title>
+      <link>https://daemonless.io/</link>
+      <guid isPermaLink="true">https://daemonless.io/</guid>
+      <pubDate>Wed, 09 Dec 2026 04:05:02 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Finding a zero-day RCE in Zoom's custom video codec</title>
-      <link>https://mrbruh.com/zoom/</link>
-      <guid isPermaLink="true">https://mrbruh.com/zoom/</guid>
-      <pubDate>Tue, 08 Dec 2026 01:32:55 +0000</pubDate>
+      <title>[HN] Building a networking switch ASIC chip</title>
+      <link>https://essenceia.github.io/projects/expresso/</link>
+      <guid isPermaLink="true">https://essenceia.github.io/projects/expresso/</guid>
+      <pubDate>Wed, 09 Dec 2026 03:59:54 +0000</pubDate>
     </item>
   </channel>
 </rss>
