@@ -4,37 +4,37 @@
     <title>每日科技热帖</title>
     <link>https://github.com/edwardhanhk/daily-tech-news</link>
     <description>每日自动抓取 Hacker News 和 Reddit 科技热帖</description>
-    <lastBuildDate>Wed, 09 Dec 2026 10:19:26 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 13:38:42 +0000</lastBuildDate>
     <generator>GitHub Actions + Python</generator>
     <item>
-      <title>[HN] We Are All Playable Characters</title>
-      <link>https://asteriskmag.com/issues/16/we-are-all-playable-characters</link>
-      <guid isPermaLink="true">https://asteriskmag.com/issues/16/we-are-all-playable-characters</guid>
-      <pubDate>Wed, 09 Dec 2026 08:25:08 +0000</pubDate>
+      <title>[HN] Qwen-SVG</title>
+      <link>https://github.com/QwenLM/Qwen-SVG</link>
+      <guid isPermaLink="true">https://github.com/QwenLM/Qwen-SVG</guid>
+      <pubDate>Thu, 10 Dec 2026 12:50:21 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] The Intel 8087 chip: logarithm algorithms</title>
-      <link>http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html</link>
-      <guid isPermaLink="true">http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html</guid>
-      <pubDate>Wed, 09 Dec 2026 06:28:47 +0000</pubDate>
+      <title>[HN] Programming Vehicles in Games</title>
+      <link>https://wassimulator.com/blog/programming-vehicles-in-games</link>
+      <guid isPermaLink="true">https://wassimulator.com/blog/programming-vehicles-in-games</guid>
+      <pubDate>Thu, 10 Dec 2026 12:48:51 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Kodak Revives Microfilm for Long-Term Records Preservation</title>
-      <link>https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/</link>
-      <guid isPermaLink="true">https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/</guid>
-      <pubDate>Wed, 09 Dec 2026 05:08:06 +0000</pubDate>
+      <title>[HN] GitHub Sponsors took a $1k fee on a $1k donation</title>
+      <link>https://hyperknot.com/blog/github-sponsors-fee-bug/</link>
+      <guid isPermaLink="true">https://hyperknot.com/blog/github-sponsors-fee-bug/</guid>
+      <pubDate>Thu, 10 Dec 2026 12:11:35 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Daemonless.io: Over 160 native FreeBSD OCI containers</title>
-      <link>https://daemonless.io/</link>
-      <guid isPermaLink="true">https://daemonless.io/</guid>
-      <pubDate>Wed, 09 Dec 2026 04:05:02 +0000</pubDate>
+      <title>[HN] Danish nonprofit Facebook alternative passed its two-year user goal in two days</title>
+      <link>https://maccus.fr/en/theta-danish-social-network/</link>
+      <guid isPermaLink="true">https://maccus.fr/en/theta-danish-social-network/</guid>
+      <pubDate>Thu, 10 Dec 2026 11:14:54 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Building a networking switch ASIC chip</title>
-      <link>https://essenceia.github.io/projects/expresso/</link>
-      <guid isPermaLink="true">https://essenceia.github.io/projects/expresso/</guid>
-      <pubDate>Wed, 09 Dec 2026 03:59:54 +0000</pubDate>
+      <title>[HN] Cloudflare's forced withdrawal of 1.1.1.1 from Belgium</title>
+      <link>https://blog.cloudflare.com/1111-withdrawal-from-belgium/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/1111-withdrawal-from-belgium/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:10:33 +0000</pubDate>
     </item>
   </channel>
 </rss>
