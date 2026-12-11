@@ -4,37 +4,37 @@
     <title>每日科技热帖</title>
     <link>https://github.com/edwardhanhk/daily-tech-news</link>
     <description>每日自动抓取 Hacker News 和 Reddit 科技热帖</description>
-    <lastBuildDate>Thu, 10 Dec 2026 13:38:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:09:21 +0000</lastBuildDate>
     <generator>GitHub Actions + Python</generator>
     <item>
-      <title>[HN] Qwen-SVG</title>
-      <link>https://github.com/QwenLM/Qwen-SVG</link>
-      <guid isPermaLink="true">https://github.com/QwenLM/Qwen-SVG</guid>
-      <pubDate>Thu, 10 Dec 2026 12:50:21 +0000</pubDate>
+      <title>[HN] Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act</title>
+      <link>https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</link>
+      <guid isPermaLink="true">https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</guid>
+      <pubDate>Fri, 11 Dec 2026 12:28:05 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Programming Vehicles in Games</title>
-      <link>https://wassimulator.com/blog/programming-vehicles-in-games</link>
-      <guid isPermaLink="true">https://wassimulator.com/blog/programming-vehicles-in-games</guid>
-      <pubDate>Thu, 10 Dec 2026 12:48:51 +0000</pubDate>
+      <title>[HN] Whoops We All Relied on Microsoft and Got Burned Again</title>
+      <link>https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/</link>
+      <guid isPermaLink="true">https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/</guid>
+      <pubDate>Fri, 11 Dec 2026 12:16:48 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] GitHub Sponsors took a $1k fee on a $1k donation</title>
-      <link>https://hyperknot.com/blog/github-sponsors-fee-bug/</link>
-      <guid isPermaLink="true">https://hyperknot.com/blog/github-sponsors-fee-bug/</guid>
-      <pubDate>Thu, 10 Dec 2026 12:11:35 +0000</pubDate>
+      <title>[HN] Don McLean, Singer-Songwriter of &quot;American Pie&quot; and &quot;Vincent,&quot; Dies at 81</title>
+      <link>https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/</link>
+      <guid isPermaLink="true">https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/</guid>
+      <pubDate>Fri, 11 Dec 2026 09:42:28 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Danish nonprofit Facebook alternative passed its two-year user goal in two days</title>
-      <link>https://maccus.fr/en/theta-danish-social-network/</link>
-      <guid isPermaLink="true">https://maccus.fr/en/theta-danish-social-network/</guid>
-      <pubDate>Thu, 10 Dec 2026 11:14:54 +0000</pubDate>
+      <title>[HN] Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</title>
+      <link>https://www.anthropic.com/news/risk-report-updates</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/risk-report-updates</guid>
+      <pubDate>Fri, 11 Dec 2026 09:13:04 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Cloudflare's forced withdrawal of 1.1.1.1 from Belgium</title>
-      <link>https://blog.cloudflare.com/1111-withdrawal-from-belgium/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/1111-withdrawal-from-belgium/</guid>
-      <pubDate>Thu, 10 Dec 2026 10:10:33 +0000</pubDate>
+      <title>[HN] OpenFace – a permanent archive for open-source AI models</title>
+      <link>https://openface.co/</link>
+      <guid isPermaLink="true">https://openface.co/</guid>
+      <pubDate>Fri, 11 Dec 2026 08:57:01 +0000</pubDate>
     </item>
   </channel>
 </rss>
