@@ -4,37 +4,37 @@
     <title>每日科技热帖</title>
     <link>https://github.com/edwardhanhk/daily-tech-news</link>
     <description>每日自动抓取 Hacker News 和 Reddit 科技热帖</description>
-    <lastBuildDate>Fri, 11 Dec 2026 14:09:21 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:03:25 +0000</lastBuildDate>
     <generator>GitHub Actions + Python</generator>
     <item>
-      <title>[HN] Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act</title>
-      <link>https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</link>
-      <guid isPermaLink="true">https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</guid>
-      <pubDate>Fri, 11 Dec 2026 12:28:05 +0000</pubDate>
+      <title>[HN] What the Old Internet Was and Why It Was Better</title>
+      <link>https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html</link>
+      <guid isPermaLink="true">https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html</guid>
+      <pubDate>Sat, 12 Dec 2026 11:29:24 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Whoops We All Relied on Microsoft and Got Burned Again</title>
-      <link>https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/</link>
-      <guid isPermaLink="true">https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/</guid>
-      <pubDate>Fri, 11 Dec 2026 12:16:48 +0000</pubDate>
+      <title>[HN] Majority of proposed data centres in Texas do not have customers</title>
+      <link>https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914</link>
+      <guid isPermaLink="true">https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914</guid>
+      <pubDate>Sat, 12 Dec 2026 11:27:47 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Don McLean, Singer-Songwriter of &quot;American Pie&quot; and &quot;Vincent,&quot; Dies at 81</title>
-      <link>https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/</link>
-      <guid isPermaLink="true">https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/</guid>
-      <pubDate>Fri, 11 Dec 2026 09:42:28 +0000</pubDate>
+      <title>[HN] Show HN: Building a Peer to Peer &quot;Internet&quot;</title>
+      <link>https://github.com/plainprince/pwb</link>
+      <guid isPermaLink="true">https://github.com/plainprince/pwb</guid>
+      <pubDate>Sat, 12 Dec 2026 10:35:10 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</title>
-      <link>https://www.anthropic.com/news/risk-report-updates</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/risk-report-updates</guid>
-      <pubDate>Fri, 11 Dec 2026 09:13:04 +0000</pubDate>
+      <title>[HN] LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage</title>
+      <link>https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/</link>
+      <guid isPermaLink="true">https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/</guid>
+      <pubDate>Sat, 12 Dec 2026 10:20:18 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] OpenFace – a permanent archive for open-source AI models</title>
-      <link>https://openface.co/</link>
-      <guid isPermaLink="true">https://openface.co/</guid>
-      <pubDate>Fri, 11 Dec 2026 08:57:01 +0000</pubDate>
+      <title>[HN] Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent</title>
+      <link>https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups</link>
+      <guid isPermaLink="true">https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups</guid>
+      <pubDate>Sat, 12 Dec 2026 10:14:16 +0000</pubDate>
     </item>
   </channel>
 </rss>
