@@ -4,37 +4,37 @@
     <title>每日科技热帖</title>
     <link>https://github.com/edwardhanhk/daily-tech-news</link>
     <description>每日自动抓取 Hacker News 和 Reddit 科技热帖</description>
-    <lastBuildDate>Sat, 12 Dec 2026 14:03:25 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 12:18:40 +0000</lastBuildDate>
     <generator>GitHub Actions + Python</generator>
     <item>
-      <title>[HN] What the Old Internet Was and Why It Was Better</title>
-      <link>https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html</link>
-      <guid isPermaLink="true">https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html</guid>
-      <pubDate>Sat, 12 Dec 2026 11:29:24 +0000</pubDate>
+      <title>[HN] Disappearing White Christmas</title>
+      <link>https://www.adriankrebs.ch/blog/white-christmas/</link>
+      <guid isPermaLink="true">https://www.adriankrebs.ch/blog/white-christmas/</guid>
+      <pubDate>Sun, 13 Dec 2026 10:33:27 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Majority of proposed data centres in Texas do not have customers</title>
-      <link>https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914</link>
-      <guid isPermaLink="true">https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914</guid>
-      <pubDate>Sat, 12 Dec 2026 11:27:47 +0000</pubDate>
+      <title>[HN] Ace Music V1 Flash: Local open weight text to song</title>
+      <link>https://github.com/ACE-Music/ACE-Music-V1-Flash</link>
+      <guid isPermaLink="true">https://github.com/ACE-Music/ACE-Music-V1-Flash</guid>
+      <pubDate>Sun, 13 Dec 2026 09:30:38 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Show HN: Building a Peer to Peer &quot;Internet&quot;</title>
-      <link>https://github.com/plainprince/pwb</link>
-      <guid isPermaLink="true">https://github.com/plainprince/pwb</guid>
-      <pubDate>Sat, 12 Dec 2026 10:35:10 +0000</pubDate>
+      <title>[HN] Tracing PostgreSQL Production Builds with eBPF and Dwarf</title>
+      <link>https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html</link>
+      <guid isPermaLink="true">https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html</guid>
+      <pubDate>Sun, 13 Dec 2026 08:54:24 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage</title>
-      <link>https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/</link>
-      <guid isPermaLink="true">https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/</guid>
-      <pubDate>Sat, 12 Dec 2026 10:20:18 +0000</pubDate>
+      <title>[HN] Oxford Handbooks</title>
+      <link>https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk</link>
+      <guid isPermaLink="true">https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk</guid>
+      <pubDate>Sun, 13 Dec 2026 06:54:47 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent</title>
-      <link>https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups</link>
-      <guid isPermaLink="true">https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups</guid>
-      <pubDate>Sat, 12 Dec 2026 10:14:16 +0000</pubDate>
+      <title>[HN] Memory safe C and C++, checked at compile time</title>
+      <link>https://safe-c-project.github.io/</link>
+      <guid isPermaLink="true">https://safe-c-project.github.io/</guid>
+      <pubDate>Sun, 13 Dec 2026 05:21:47 +0000</pubDate>
     </item>
   </channel>
 </rss>
