@@ -4,37 +4,37 @@
     <title>每日科技热帖</title>
     <link>https://github.com/edwardhanhk/daily-tech-news</link>
     <description>每日自动抓取 Hacker News 和 Reddit 科技热帖</description>
-    <lastBuildDate>Sun, 13 Dec 2026 12:18:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 13:03:54 +0000</lastBuildDate>
     <generator>GitHub Actions + Python</generator>
     <item>
-      <title>[HN] Disappearing White Christmas</title>
-      <link>https://www.adriankrebs.ch/blog/white-christmas/</link>
-      <guid isPermaLink="true">https://www.adriankrebs.ch/blog/white-christmas/</guid>
-      <pubDate>Sun, 13 Dec 2026 10:33:27 +0000</pubDate>
+      <title>[HN] DeepSeek-v4.1-Flash-1214</title>
+      <link>https://api-docs.deepseek.com/zh-cn/updates/</link>
+      <guid isPermaLink="true">https://api-docs.deepseek.com/zh-cn/updates/</guid>
+      <pubDate>Mon, 14 Dec 2026 12:40:17 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Ace Music V1 Flash: Local open weight text to song</title>
-      <link>https://github.com/ACE-Music/ACE-Music-V1-Flash</link>
-      <guid isPermaLink="true">https://github.com/ACE-Music/ACE-Music-V1-Flash</guid>
-      <pubDate>Sun, 13 Dec 2026 09:30:38 +0000</pubDate>
+      <title>[HN] Radio ga ga replaces screens with analog dials and e-ink display for AI audio</title>
+      <link>https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/</link>
+      <guid isPermaLink="true">https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/</guid>
+      <pubDate>Mon, 14 Dec 2026 12:20:10 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Tracing PostgreSQL Production Builds with eBPF and Dwarf</title>
-      <link>https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html</link>
-      <guid isPermaLink="true">https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html</guid>
-      <pubDate>Sun, 13 Dec 2026 08:54:24 +0000</pubDate>
+      <title>[HN] Show HN: Clackety – Mechanical keyboard sounds for the web</title>
+      <link>https://clackety.hunvreus.workers.dev/</link>
+      <guid isPermaLink="true">https://clackety.hunvreus.workers.dev/</guid>
+      <pubDate>Mon, 14 Dec 2026 12:19:32 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Oxford Handbooks</title>
-      <link>https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk</link>
-      <guid isPermaLink="true">https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk</guid>
-      <pubDate>Sun, 13 Dec 2026 06:54:47 +0000</pubDate>
+      <title>[HN] AI Is Not Intelligent</title>
+      <link>https://firstthings.com/ai-is-not-intelligent/</link>
+      <guid isPermaLink="true">https://firstthings.com/ai-is-not-intelligent/</guid>
+      <pubDate>Mon, 14 Dec 2026 12:19:32 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Memory safe C and C++, checked at compile time</title>
-      <link>https://safe-c-project.github.io/</link>
-      <guid isPermaLink="true">https://safe-c-project.github.io/</guid>
-      <pubDate>Sun, 13 Dec 2026 05:21:47 +0000</pubDate>
+      <title>[HN] GitHub Sponsors is still not paying thousands of dollars to open source devs</title>
+      <link>https://tadhglewis.dev/github-sponsors-not-paid/</link>
+      <guid isPermaLink="true">https://tadhglewis.dev/github-sponsors-not-paid/</guid>
+      <pubDate>Mon, 14 Dec 2026 11:52:31 +0000</pubDate>
     </item>
   </channel>
 </rss>
