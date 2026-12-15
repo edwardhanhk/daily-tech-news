@@ -4,37 +4,37 @@
     <title>每日科技热帖</title>
     <link>https://github.com/edwardhanhk/daily-tech-news</link>
     <description>每日自动抓取 Hacker News 和 Reddit 科技热帖</description>
-    <lastBuildDate>Mon, 14 Dec 2026 13:03:54 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 18:53:57 +0000</lastBuildDate>
     <generator>GitHub Actions + Python</generator>
     <item>
-      <title>[HN] DeepSeek-v4.1-Flash-1214</title>
-      <link>https://api-docs.deepseek.com/zh-cn/updates/</link>
-      <guid isPermaLink="true">https://api-docs.deepseek.com/zh-cn/updates/</guid>
-      <pubDate>Mon, 14 Dec 2026 12:40:17 +0000</pubDate>
+      <title>[HN] Fibmalloc, the new fastest general-purpose memory allocator</title>
+      <link>https://github.com/rfgplk/fibmalloc</link>
+      <guid isPermaLink="true">https://github.com/rfgplk/fibmalloc</guid>
+      <pubDate>Tue, 15 Dec 2026 17:26:23 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Radio ga ga replaces screens with analog dials and e-ink display for AI audio</title>
-      <link>https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/</link>
-      <guid isPermaLink="true">https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/</guid>
-      <pubDate>Mon, 14 Dec 2026 12:20:10 +0000</pubDate>
+      <title>[HN] Stellantis to Pause Production at Nine North American Plants</title>
+      <link>https://www.edmunds.com/car-news/stellantis-to-pause-production-across-nine-plants-2027.html</link>
+      <guid isPermaLink="true">https://www.edmunds.com/car-news/stellantis-to-pause-production-across-nine-plants-2027.html</guid>
+      <pubDate>Tue, 15 Dec 2026 17:23:50 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Show HN: Clackety – Mechanical keyboard sounds for the web</title>
-      <link>https://clackety.hunvreus.workers.dev/</link>
-      <guid isPermaLink="true">https://clackety.hunvreus.workers.dev/</guid>
-      <pubDate>Mon, 14 Dec 2026 12:19:32 +0000</pubDate>
+      <title>[HN] Windows testing 2 new sub system NtBasic and TrustedApp</title>
+      <link>https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/</link>
+      <guid isPermaLink="true">https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/</guid>
+      <pubDate>Tue, 15 Dec 2026 17:11:48 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] AI Is Not Intelligent</title>
-      <link>https://firstthings.com/ai-is-not-intelligent/</link>
-      <guid isPermaLink="true">https://firstthings.com/ai-is-not-intelligent/</guid>
-      <pubDate>Mon, 14 Dec 2026 12:19:32 +0000</pubDate>
+      <title>[HN] Kyber – An OSS in-database reactivity engine for live queries in Postgres</title>
+      <link>https://kybersql.com/whitepaper</link>
+      <guid isPermaLink="true">https://kybersql.com/whitepaper</guid>
+      <pubDate>Tue, 15 Dec 2026 16:42:00 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] GitHub Sponsors is still not paying thousands of dollars to open source devs</title>
-      <link>https://tadhglewis.dev/github-sponsors-not-paid/</link>
-      <guid isPermaLink="true">https://tadhglewis.dev/github-sponsors-not-paid/</guid>
-      <pubDate>Mon, 14 Dec 2026 11:52:31 +0000</pubDate>
+      <title>[HN] Winamp clone in a 55kb HTML file</title>
+      <link>https://github.com/webxos/webXOS/tree/main/mobileamp</link>
+      <guid isPermaLink="true">https://github.com/webxos/webXOS/tree/main/mobileamp</guid>
+      <pubDate>Tue, 15 Dec 2026 16:37:16 +0000</pubDate>
     </item>
   </channel>
 </rss>
