@@ -4,37 +4,37 @@
     <title>每日科技热帖</title>
     <link>https://github.com/edwardhanhk/daily-tech-news</link>
     <description>每日自动抓取 Hacker News 和 Reddit 科技热帖</description>
-    <lastBuildDate>Thu, 17 Dec 2026 05:04:11 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 04:32:07 +0000</lastBuildDate>
     <generator>GitHub Actions + Python</generator>
     <item>
-      <title>[HN] CU scientists discover first new land mammal from the US in 8 decades</title>
-      <link>https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades</link>
-      <guid isPermaLink="true">https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades</guid>
-      <pubDate>Wed, 16 Dec 2026 23:45:36 +0000</pubDate>
+      <title>[HN] Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed</title>
+      <link>https://github.com/FedNazar/KittenRed</link>
+      <guid isPermaLink="true">https://github.com/FedNazar/KittenRed</guid>
+      <pubDate>Thu, 17 Dec 2026 22:46:15 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving</title>
-      <link>https://news.ycombinator.com/item?id=50927980</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50927980</guid>
-      <pubDate>Wed, 16 Dec 2026 23:44:46 +0000</pubDate>
+      <title>[HN] Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows</title>
+      <link>https://lukstei.com/dsh-plugins/</link>
+      <guid isPermaLink="true">https://lukstei.com/dsh-plugins/</guid>
+      <pubDate>Thu, 17 Dec 2026 22:30:17 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] A woman buried in France 23k years ago carried Siberian DNA</title>
-      <link>https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635</link>
-      <guid isPermaLink="true">https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635</guid>
-      <pubDate>Thu, 17 Dec 2026 01:49:38 +0000</pubDate>
+      <title>[HN] Formally Verifying Signal's Security at the Machine-Code Level</title>
+      <link>https://arxiv.org/abs/2612.26424</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.26424</guid>
+      <pubDate>Fri, 18 Dec 2026 02:53:49 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'</title>
-      <link>https://www.pgbouncer.org/changelog.html#pgbouncer-126x</link>
-      <guid isPermaLink="true">https://www.pgbouncer.org/changelog.html#pgbouncer-126x</guid>
-      <pubDate>Thu, 17 Dec 2026 01:12:08 +0000</pubDate>
+      <title>[HN] Mathocalypse Tracker</title>
+      <link>https://defensesindepth.bio/mathocalypse-tracker/</link>
+      <guid isPermaLink="true">https://defensesindepth.bio/mathocalypse-tracker/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:33:39 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Linux privilege escalation on every kernel from v4.20</title>
-      <link>https://seclists.org/oss-sec/2026/q4/1214</link>
-      <guid isPermaLink="true">https://seclists.org/oss-sec/2026/q4/1214</guid>
-      <pubDate>Thu, 17 Dec 2026 00:04:32 +0000</pubDate>
+      <title>[HN] Π1: Expanding the Horizon of Physical Autonomy</title>
+      <link>https://www.pi.website/blog/pi1</link>
+      <guid isPermaLink="true">https://www.pi.website/blog/pi1</guid>
+      <pubDate>Fri, 18 Dec 2026 00:32:18 +0000</pubDate>
     </item>
   </channel>
 </rss>
