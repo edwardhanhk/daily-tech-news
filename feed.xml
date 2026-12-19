@@ -4,37 +4,37 @@
     <title>每日科技热帖</title>
     <link>https://github.com/edwardhanhk/daily-tech-news</link>
     <description>每日自动抓取 Hacker News 和 Reddit 科技热帖</description>
-    <lastBuildDate>Fri, 18 Dec 2026 04:32:07 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 04:25:57 +0000</lastBuildDate>
     <generator>GitHub Actions + Python</generator>
     <item>
-      <title>[HN] Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed</title>
-      <link>https://github.com/FedNazar/KittenRed</link>
-      <guid isPermaLink="true">https://github.com/FedNazar/KittenRed</guid>
-      <pubDate>Thu, 17 Dec 2026 22:46:15 +0000</pubDate>
+      <title>[HN] Ask HN: How can one help improve open models?</title>
+      <link>https://news.ycombinator.com/item?id=50960937</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50960937</guid>
+      <pubDate>Sat, 19 Dec 2026 03:07:18 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows</title>
-      <link>https://lukstei.com/dsh-plugins/</link>
-      <guid isPermaLink="true">https://lukstei.com/dsh-plugins/</guid>
-      <pubDate>Thu, 17 Dec 2026 22:30:17 +0000</pubDate>
+      <title>[HN] Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook</title>
+      <link>https://weirdware.io/aurora/cyberpunk-performance.html</link>
+      <guid isPermaLink="true">https://weirdware.io/aurora/cyberpunk-performance.html</guid>
+      <pubDate>Sat, 19 Dec 2026 01:31:44 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Formally Verifying Signal's Security at the Machine-Code Level</title>
-      <link>https://arxiv.org/abs/2612.26424</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.26424</guid>
-      <pubDate>Fri, 18 Dec 2026 02:53:49 +0000</pubDate>
+      <title>[HN] Muse Video 2</title>
+      <link>https://dev.meta.ai/models/muse-video</link>
+      <guid isPermaLink="true">https://dev.meta.ai/models/muse-video</guid>
+      <pubDate>Sat, 19 Dec 2026 01:23:13 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Mathocalypse Tracker</title>
-      <link>https://defensesindepth.bio/mathocalypse-tracker/</link>
-      <guid isPermaLink="true">https://defensesindepth.bio/mathocalypse-tracker/</guid>
-      <pubDate>Fri, 18 Dec 2026 00:33:39 +0000</pubDate>
+      <title>[HN] Three bugs in Anthropic's verified Rattle parser</title>
+      <link>https://modulovalue.com/blog/bugs-in-a-verified-parser/</link>
+      <guid isPermaLink="true">https://modulovalue.com/blog/bugs-in-a-verified-parser/</guid>
+      <pubDate>Fri, 18 Dec 2026 23:17:24 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Π1: Expanding the Horizon of Physical Autonomy</title>
-      <link>https://www.pi.website/blog/pi1</link>
-      <guid isPermaLink="true">https://www.pi.website/blog/pi1</guid>
-      <pubDate>Fri, 18 Dec 2026 00:32:18 +0000</pubDate>
+      <title>[HN] LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels</title>
+      <link>https://arxiv.org/abs/2612.14168</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.14168</guid>
+      <pubDate>Fri, 18 Dec 2026 23:14:46 +0000</pubDate>
     </item>
   </channel>
 </rss>
