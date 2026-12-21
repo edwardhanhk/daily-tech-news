@@ -4,37 +4,37 @@
     <title>每日科技热帖</title>
     <link>https://github.com/edwardhanhk/daily-tech-news</link>
     <description>每日自动抓取 Hacker News 和 Reddit 科技热帖</description>
-    <lastBuildDate>Sun, 20 Dec 2026 04:07:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 04:39:53 +0000</lastBuildDate>
     <generator>GitHub Actions + Python</generator>
     <item>
-      <title>[HN] Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s</title>
-      <link>https://compute.cheap/models/deepseek-v4-1-flash</link>
-      <guid isPermaLink="true">https://compute.cheap/models/deepseek-v4-1-flash</guid>
-      <pubDate>Sun, 20 Dec 2026 02:44:21 +0000</pubDate>
+      <title>[HN] Multiple Bangladeshi banks suspend digital services to address cyberattack risks</title>
+      <link>https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661</link>
+      <guid isPermaLink="true">https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661</guid>
+      <pubDate>Mon, 21 Dec 2026 03:14:44 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip</title>
-      <link>https://github.com/gianklug/esp-dect</link>
-      <guid isPermaLink="true">https://github.com/gianklug/esp-dect</guid>
-      <pubDate>Sun, 20 Dec 2026 02:43:03 +0000</pubDate>
+      <title>[HN] Anthropic designed Rattle to prevent ML research</title>
+      <link>https://twitter.com/macintogdev/status/2134722652149358923</link>
+      <guid isPermaLink="true">https://twitter.com/macintogdev/status/2134722652149358923</guid>
+      <pubDate>Mon, 21 Dec 2026 03:09:08 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Claudnt: A chatbot that refuses every request</title>
-      <link>https://www.daniellitt.com/research-preview/</link>
-      <guid isPermaLink="true">https://www.daniellitt.com/research-preview/</guid>
-      <pubDate>Sun, 20 Dec 2026 02:16:33 +0000</pubDate>
+      <title>[HN] MIT IAP 2027</title>
+      <link>https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/</link>
+      <guid isPermaLink="true">https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/</guid>
+      <pubDate>Mon, 21 Dec 2026 02:36:01 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q</title>
-      <link>https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture</link>
-      <guid isPermaLink="true">https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture</guid>
-      <pubDate>Sun, 20 Dec 2026 00:59:15 +0000</pubDate>
+      <title>[HN] EY study: 58% employees say checking the output of AI agents takes more effort</title>
+      <link>https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned</link>
+      <guid isPermaLink="true">https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned</guid>
+      <pubDate>Mon, 21 Dec 2026 01:58:31 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Finding a zero-day RCE in Zoom's custom video codec</title>
-      <link>https://mrbruh.com/zoom/#exploitation</link>
-      <guid isPermaLink="true">https://mrbruh.com/zoom/#exploitation</guid>
-      <pubDate>Sat, 19 Dec 2026 23:40:53 +0000</pubDate>
+      <title>[HN] OpenAI halts AI experiment after agents begin pursuing own goals</title>
+      <link>https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/</guid>
+      <pubDate>Mon, 21 Dec 2026 01:45:19 +0000</pubDate>
     </item>
   </channel>
 </rss>
