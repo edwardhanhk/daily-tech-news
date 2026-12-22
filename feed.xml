@@ -4,37 +4,37 @@
     <title>每日科技热帖</title>
     <link>https://github.com/edwardhanhk/daily-tech-news</link>
     <description>每日自动抓取 Hacker News 和 Reddit 科技热帖</description>
-    <lastBuildDate>Mon, 21 Dec 2026 04:39:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:56:38 +0000</lastBuildDate>
     <generator>GitHub Actions + Python</generator>
     <item>
-      <title>[HN] Multiple Bangladeshi banks suspend digital services to address cyberattack risks</title>
-      <link>https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661</link>
-      <guid isPermaLink="true">https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661</guid>
-      <pubDate>Mon, 21 Dec 2026 03:14:44 +0000</pubDate>
+      <title>[HN] Radiance Sweeping – Building Real-Time Global Illumination</title>
+      <link>https://jason.today/radiance-sweeping-post</link>
+      <guid isPermaLink="true">https://jason.today/radiance-sweeping-post</guid>
+      <pubDate>Tue, 22 Dec 2026 04:53:09 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Anthropic designed Rattle to prevent ML research</title>
-      <link>https://twitter.com/macintogdev/status/2134722652149358923</link>
-      <guid isPermaLink="true">https://twitter.com/macintogdev/status/2134722652149358923</guid>
-      <pubDate>Mon, 21 Dec 2026 03:09:08 +0000</pubDate>
+      <title>[HN] Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals</title>
+      <link>https://github.com/day50-dev/unrefuse</link>
+      <guid isPermaLink="true">https://github.com/day50-dev/unrefuse</guid>
+      <pubDate>Tue, 22 Dec 2026 03:39:25 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] MIT IAP 2027</title>
-      <link>https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/</link>
-      <guid isPermaLink="true">https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/</guid>
-      <pubDate>Mon, 21 Dec 2026 02:36:01 +0000</pubDate>
+      <title>[HN] Sitting Congress members have ties to Anthropic</title>
+      <link>https://kevinnbass.github.io/anthropic-network-money-congress/</link>
+      <guid isPermaLink="true">https://kevinnbass.github.io/anthropic-network-money-congress/</guid>
+      <pubDate>Tue, 22 Dec 2026 03:33:41 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] EY study: 58% employees say checking the output of AI agents takes more effort</title>
-      <link>https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned</link>
-      <guid isPermaLink="true">https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned</guid>
-      <pubDate>Mon, 21 Dec 2026 01:58:31 +0000</pubDate>
+      <title>[HN] Anthropic and Opus 5.6 safeguards block researching your own family tree</title>
+      <link>https://news.ycombinator.com/item?id=51000903</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51000903</guid>
+      <pubDate>Tue, 22 Dec 2026 02:25:42 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] OpenAI halts AI experiment after agents begin pursuing own goals</title>
-      <link>https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/</link>
-      <guid isPermaLink="true">https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/</guid>
-      <pubDate>Mon, 21 Dec 2026 01:45:19 +0000</pubDate>
+      <title>[HN] DeepSeek prices may be causing Anthropic to influence government regulations</title>
+      <link>https://mutable.cc/blog/deepseek-is-crushing-anthropic/</link>
+      <guid isPermaLink="true">https://mutable.cc/blog/deepseek-is-crushing-anthropic/</guid>
+      <pubDate>Tue, 22 Dec 2026 02:18:16 +0000</pubDate>
     </item>
   </channel>
 </rss>
