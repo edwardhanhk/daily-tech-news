@@ -4,37 +4,37 @@
     <title>每日科技热帖</title>
     <link>https://github.com/edwardhanhk/daily-tech-news</link>
     <description>每日自动抓取 Hacker News 和 Reddit 科技热帖</description>
-    <lastBuildDate>Tue, 22 Dec 2026 05:56:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:16:19 +0000</lastBuildDate>
     <generator>GitHub Actions + Python</generator>
     <item>
-      <title>[HN] Radiance Sweeping – Building Real-Time Global Illumination</title>
-      <link>https://jason.today/radiance-sweeping-post</link>
-      <guid isPermaLink="true">https://jason.today/radiance-sweeping-post</guid>
-      <pubDate>Tue, 22 Dec 2026 04:53:09 +0000</pubDate>
+      <title>[HN] Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling</title>
+      <link>https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</link>
+      <guid isPermaLink="true">https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</guid>
+      <pubDate>Wed, 23 Dec 2026 04:46:16 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals</title>
-      <link>https://github.com/day50-dev/unrefuse</link>
-      <guid isPermaLink="true">https://github.com/day50-dev/unrefuse</guid>
-      <pubDate>Tue, 22 Dec 2026 03:39:25 +0000</pubDate>
+      <title>[HN] UTM 5 brings snapshots and disposable VMs to Apple Virtualization</title>
+      <link>https://github.com/utmapp/UTM/releases/tag/v5.0.8</link>
+      <guid isPermaLink="true">https://github.com/utmapp/UTM/releases/tag/v5.0.8</guid>
+      <pubDate>Wed, 23 Dec 2026 04:44:21 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Sitting Congress members have ties to Anthropic</title>
-      <link>https://kevinnbass.github.io/anthropic-network-money-congress/</link>
-      <guid isPermaLink="true">https://kevinnbass.github.io/anthropic-network-money-congress/</guid>
-      <pubDate>Tue, 22 Dec 2026 03:33:41 +0000</pubDate>
+      <title>[HN] Claude's constitution – Our vision for Claude's character</title>
+      <link>https://www.anthropic.com/constitution</link>
+      <guid isPermaLink="true">https://www.anthropic.com/constitution</guid>
+      <pubDate>Wed, 23 Dec 2026 04:42:19 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Anthropic and Opus 5.6 safeguards block researching your own family tree</title>
-      <link>https://news.ycombinator.com/item?id=51000903</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51000903</guid>
-      <pubDate>Tue, 22 Dec 2026 02:25:42 +0000</pubDate>
+      <title>[HN] WLBR is born: help us fund GIMP</title>
+      <link>https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/</link>
+      <guid isPermaLink="true">https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/</guid>
+      <pubDate>Wed, 23 Dec 2026 04:20:28 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] DeepSeek prices may be causing Anthropic to influence government regulations</title>
-      <link>https://mutable.cc/blog/deepseek-is-crushing-anthropic/</link>
-      <guid isPermaLink="true">https://mutable.cc/blog/deepseek-is-crushing-anthropic/</guid>
-      <pubDate>Tue, 22 Dec 2026 02:18:16 +0000</pubDate>
+      <title>[HN] Can decoding dog DNA explain how genes influence personality?</title>
+      <link>https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality</link>
+      <guid isPermaLink="true">https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality</guid>
+      <pubDate>Wed, 23 Dec 2026 04:04:57 +0000</pubDate>
     </item>
   </channel>
 </rss>
