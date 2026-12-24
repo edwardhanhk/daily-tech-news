@@ -4,37 +4,37 @@
     <title>每日科技热帖</title>
     <link>https://github.com/edwardhanhk/daily-tech-news</link>
     <description>每日自动抓取 Hacker News 和 Reddit 科技热帖</description>
-    <lastBuildDate>Wed, 23 Dec 2026 05:16:19 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:22:08 +0000</lastBuildDate>
     <generator>GitHub Actions + Python</generator>
     <item>
-      <title>[HN] Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling</title>
-      <link>https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</link>
-      <guid isPermaLink="true">https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</guid>
-      <pubDate>Wed, 23 Dec 2026 04:46:16 +0000</pubDate>
+      <title>[HN] Opus 5.6 passes Opus 5.5 as most condescending model</title>
+      <link>https://micjm.com/blog/opus-5.6-most-condescending/</link>
+      <guid isPermaLink="true">https://micjm.com/blog/opus-5.6-most-condescending/</guid>
+      <pubDate>Wed, 23 Dec 2026 23:53:32 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] UTM 5 brings snapshots and disposable VMs to Apple Virtualization</title>
-      <link>https://github.com/utmapp/UTM/releases/tag/v5.0.8</link>
-      <guid isPermaLink="true">https://github.com/utmapp/UTM/releases/tag/v5.0.8</guid>
-      <pubDate>Wed, 23 Dec 2026 04:44:21 +0000</pubDate>
+      <title>[HN] Neon vs. Opus: we measured what benchmarks can't tell you</title>
+      <link>https://devin.ai/blog/neon-vs-opus</link>
+      <guid isPermaLink="true">https://devin.ai/blog/neon-vs-opus</guid>
+      <pubDate>Wed, 23 Dec 2026 23:51:07 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Claude's constitution – Our vision for Claude's character</title>
-      <link>https://www.anthropic.com/constitution</link>
-      <guid isPermaLink="true">https://www.anthropic.com/constitution</guid>
-      <pubDate>Wed, 23 Dec 2026 04:42:19 +0000</pubDate>
+      <title>[HN] A sonnet for another machine</title>
+      <link>https://openai.com/index/surprising-agent-behavior-in-eim1/</link>
+      <guid isPermaLink="true">https://openai.com/index/surprising-agent-behavior-in-eim1/</guid>
+      <pubDate>Thu, 24 Dec 2026 02:13:48 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] WLBR is born: help us fund GIMP</title>
-      <link>https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/</link>
-      <guid isPermaLink="true">https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/</guid>
-      <pubDate>Wed, 23 Dec 2026 04:20:28 +0000</pubDate>
+      <title>[HN] Warn HN: Vultr server down for 3 days, support unreachable</title>
+      <link>https://news.ycombinator.com/item?id=51031812</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51031812</guid>
+      <pubDate>Thu, 24 Dec 2026 01:38:28 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Can decoding dog DNA explain how genes influence personality?</title>
-      <link>https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality</link>
-      <guid isPermaLink="true">https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality</guid>
-      <pubDate>Wed, 23 Dec 2026 04:04:57 +0000</pubDate>
+      <title>[HN] Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes</title>
+      <link>https://nissestyrelsen.dk/en/index.html</link>
+      <guid isPermaLink="true">https://nissestyrelsen.dk/en/index.html</guid>
+      <pubDate>Thu, 24 Dec 2026 00:50:46 +0000</pubDate>
     </item>
   </channel>
 </rss>
