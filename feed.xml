@@ -4,37 +4,37 @@
     <title>每日科技热帖</title>
     <link>https://github.com/edwardhanhk/daily-tech-news</link>
     <description>每日自动抓取 Hacker News 和 Reddit 科技热帖</description>
-    <lastBuildDate>Thu, 24 Dec 2026 05:22:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:05:07 +0000</lastBuildDate>
     <generator>GitHub Actions + Python</generator>
     <item>
-      <title>[HN] Opus 5.6 passes Opus 5.5 as most condescending model</title>
-      <link>https://micjm.com/blog/opus-5.6-most-condescending/</link>
-      <guid isPermaLink="true">https://micjm.com/blog/opus-5.6-most-condescending/</guid>
-      <pubDate>Wed, 23 Dec 2026 23:53:32 +0000</pubDate>
+      <title>[HN] Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation</title>
+      <link>https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/</link>
+      <guid isPermaLink="true">https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/</guid>
+      <pubDate>Thu, 24 Dec 2026 21:58:46 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Neon vs. Opus: we measured what benchmarks can't tell you</title>
-      <link>https://devin.ai/blog/neon-vs-opus</link>
-      <guid isPermaLink="true">https://devin.ai/blog/neon-vs-opus</guid>
-      <pubDate>Wed, 23 Dec 2026 23:51:07 +0000</pubDate>
+      <title>[HN] A full 0-click AirDrop chain from a TLS bug</title>
+      <link>https://calif.io/research/airdrop</link>
+      <guid isPermaLink="true">https://calif.io/research/airdrop</guid>
+      <pubDate>Thu, 24 Dec 2026 21:42:31 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] A sonnet for another machine</title>
-      <link>https://openai.com/index/surprising-agent-behavior-in-eim1/</link>
-      <guid isPermaLink="true">https://openai.com/index/surprising-agent-behavior-in-eim1/</guid>
-      <pubDate>Thu, 24 Dec 2026 02:13:48 +0000</pubDate>
+      <title>[HN] What's New in Ruby 4.1</title>
+      <link>https://nithinbekal.com/posts/ruby-4-1/</link>
+      <guid isPermaLink="true">https://nithinbekal.com/posts/ruby-4-1/</guid>
+      <pubDate>Fri, 25 Dec 2026 02:58:54 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Warn HN: Vultr server down for 3 days, support unreachable</title>
-      <link>https://news.ycombinator.com/item?id=51031812</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51031812</guid>
-      <pubDate>Thu, 24 Dec 2026 01:38:28 +0000</pubDate>
+      <title>[HN] Zerotier Data Security Incident</title>
+      <link>https://status.zerotier.com/posts/details/PEAUZTB</link>
+      <guid isPermaLink="true">https://status.zerotier.com/posts/details/PEAUZTB</guid>
+      <pubDate>Fri, 25 Dec 2026 02:49:27 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes</title>
-      <link>https://nissestyrelsen.dk/en/index.html</link>
-      <guid isPermaLink="true">https://nissestyrelsen.dk/en/index.html</guid>
-      <pubDate>Thu, 24 Dec 2026 00:50:46 +0000</pubDate>
+      <title>[HN] Meta's legal exposure for spammy ads isn't going away quickly</title>
+      <link>https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm</link>
+      <guid isPermaLink="true">https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm</guid>
+      <pubDate>Fri, 25 Dec 2026 01:04:56 +0000</pubDate>
     </item>
   </channel>
 </rss>
