@@ -4,37 +4,37 @@
     <title>每日科技热帖</title>
     <link>https://github.com/edwardhanhk/daily-tech-news</link>
     <description>每日自动抓取 Hacker News 和 Reddit 科技热帖</description>
-    <lastBuildDate>Sat, 26 Dec 2026 05:02:46 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 04:51:58 +0000</lastBuildDate>
     <generator>GitHub Actions + Python</generator>
     <item>
-      <title>[HN] Ten years of indie hacking, killed by AI</title>
-      <link>https://www.coryzue.com/writing/the-end-of-an-era/</link>
-      <guid isPermaLink="true">https://www.coryzue.com/writing/the-end-of-an-era/</guid>
-      <pubDate>Sat, 26 Dec 2026 04:40:48 +0000</pubDate>
+      <title>[HN] Dither is a programming language for creative coding</title>
+      <link>https://dither-lang.netlify.app/</link>
+      <guid isPermaLink="true">https://dither-lang.netlify.app/</guid>
+      <pubDate>Sun, 27 Dec 2026 03:57:34 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] The Coming Technological Singularity, Vernor Vinge (1993)</title>
-      <link>https://mindstalk.net/vinge/vinge-sing.html</link>
-      <guid isPermaLink="true">https://mindstalk.net/vinge/vinge-sing.html</guid>
-      <pubDate>Sat, 26 Dec 2026 02:23:44 +0000</pubDate>
+      <title>[HN] Ask HN: How Would AI Smell?</title>
+      <link>https://news.ycombinator.com/item?id=51069669</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51069669</guid>
+      <pubDate>Sun, 27 Dec 2026 02:48:26 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] In-browser STM32 bare metal Arduino-like IDE</title>
-      <link>https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/</link>
-      <guid isPermaLink="true">https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/</guid>
-      <pubDate>Sat, 26 Dec 2026 01:53:14 +0000</pubDate>
+      <title>[HN] Show HN: An ESP32 Car Gauge</title>
+      <link>https://github.com/zhengnanli/round-gauge</link>
+      <guid isPermaLink="true">https://github.com/zhengnanli/round-gauge</guid>
+      <pubDate>Sun, 27 Dec 2026 02:35:48 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Thin NbP wires outperform copper in computer chips</title>
-      <link>https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/</link>
-      <guid isPermaLink="true">https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/</guid>
-      <pubDate>Sat, 26 Dec 2026 00:39:14 +0000</pubDate>
+      <title>[HN] Offline 2026 IRS Schedule C bank CSV categorizer</title>
+      <link>https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer</link>
+      <guid isPermaLink="true">https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer</guid>
+      <pubDate>Sun, 27 Dec 2026 02:28:47 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Dolphin Progress Release 2612</title>
-      <link>https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/</link>
-      <guid isPermaLink="true">https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/</guid>
-      <pubDate>Sat, 26 Dec 2026 00:37:41 +0000</pubDate>
+      <title>[HN] Toyota says its all-solid-state EV batteries are coming in 2027 or 2028</title>
+      <link>https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/</link>
+      <guid isPermaLink="true">https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:26:40 +0000</pubDate>
     </item>
   </channel>
 </rss>
