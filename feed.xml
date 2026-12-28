@@ -4,37 +4,37 @@
     <title>每日科技热帖</title>
     <link>https://github.com/edwardhanhk/daily-tech-news</link>
     <description>每日自动抓取 Hacker News 和 Reddit 科技热帖</description>
-    <lastBuildDate>Sun, 27 Dec 2026 04:51:58 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:19:34 +0000</lastBuildDate>
     <generator>GitHub Actions + Python</generator>
     <item>
-      <title>[HN] Dither is a programming language for creative coding</title>
-      <link>https://dither-lang.netlify.app/</link>
-      <guid isPermaLink="true">https://dither-lang.netlify.app/</guid>
-      <pubDate>Sun, 27 Dec 2026 03:57:34 +0000</pubDate>
+      <title>[HN] University of Arizona Systems Down After Cybersecurity Incident</title>
+      <link>https://it.arizona.edu/incident</link>
+      <guid isPermaLink="true">https://it.arizona.edu/incident</guid>
+      <pubDate>Mon, 28 Dec 2026 03:45:35 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Ask HN: How Would AI Smell?</title>
-      <link>https://news.ycombinator.com/item?id=51069669</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51069669</guid>
-      <pubDate>Sun, 27 Dec 2026 02:48:26 +0000</pubDate>
+      <title>[HN] Show HN: Multiplayer ADE for Teams Alignment</title>
+      <link>https://chord.xerus.ai</link>
+      <guid isPermaLink="true">https://chord.xerus.ai</guid>
+      <pubDate>Mon, 28 Dec 2026 03:23:34 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Show HN: An ESP32 Car Gauge</title>
-      <link>https://github.com/zhengnanli/round-gauge</link>
-      <guid isPermaLink="true">https://github.com/zhengnanli/round-gauge</guid>
-      <pubDate>Sun, 27 Dec 2026 02:35:48 +0000</pubDate>
+      <title>[HN] Writing Leads to Thinking</title>
+      <link>https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/</link>
+      <guid isPermaLink="true">https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/</guid>
+      <pubDate>Mon, 28 Dec 2026 02:59:06 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Offline 2026 IRS Schedule C bank CSV categorizer</title>
-      <link>https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer</link>
-      <guid isPermaLink="true">https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer</guid>
-      <pubDate>Sun, 27 Dec 2026 02:28:47 +0000</pubDate>
+      <title>[HN] My Little Software Factory</title>
+      <link>https://obryant.dev/p/little-software-factory/</link>
+      <guid isPermaLink="true">https://obryant.dev/p/little-software-factory/</guid>
+      <pubDate>Mon, 28 Dec 2026 02:42:00 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Toyota says its all-solid-state EV batteries are coming in 2027 or 2028</title>
-      <link>https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/</link>
-      <guid isPermaLink="true">https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/</guid>
-      <pubDate>Sun, 27 Dec 2026 00:26:40 +0000</pubDate>
+      <title>[HN] Anthropic engineer confirms putting a trojan in Claude Desktop</title>
+      <link>https://twitter.com/addyosmani/status/2137276318526148657</link>
+      <guid isPermaLink="true">https://twitter.com/addyosmani/status/2137276318526148657</guid>
+      <pubDate>Mon, 28 Dec 2026 02:32:15 +0000</pubDate>
     </item>
   </channel>
 </rss>
