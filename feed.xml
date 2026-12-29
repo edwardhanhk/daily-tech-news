@@ -4,37 +4,37 @@
     <title>每日科技热帖</title>
     <link>https://github.com/edwardhanhk/daily-tech-news</link>
     <description>每日自动抓取 Hacker News 和 Reddit 科技热帖</description>
-    <lastBuildDate>Mon, 28 Dec 2026 05:19:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:23:52 +0000</lastBuildDate>
     <generator>GitHub Actions + Python</generator>
     <item>
-      <title>[HN] University of Arizona Systems Down After Cybersecurity Incident</title>
-      <link>https://it.arizona.edu/incident</link>
-      <guid isPermaLink="true">https://it.arizona.edu/incident</guid>
-      <pubDate>Mon, 28 Dec 2026 03:45:35 +0000</pubDate>
+      <title>[HN] rm -rf /usr (2011)</title>
+      <link>https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123</link>
+      <guid isPermaLink="true">https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123</guid>
+      <pubDate>Tue, 29 Dec 2026 05:28:12 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Show HN: Multiplayer ADE for Teams Alignment</title>
-      <link>https://chord.xerus.ai</link>
-      <guid isPermaLink="true">https://chord.xerus.ai</guid>
-      <pubDate>Mon, 28 Dec 2026 03:23:34 +0000</pubDate>
+      <title>[HN] Every &quot;rogue AI&quot; incident was prompted to go rogue</title>
+      <link>https://emeraldbook.org/news/dec-2526-2/</link>
+      <guid isPermaLink="true">https://emeraldbook.org/news/dec-2526-2/</guid>
+      <pubDate>Tue, 29 Dec 2026 04:13:21 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Writing Leads to Thinking</title>
-      <link>https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/</link>
-      <guid isPermaLink="true">https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/</guid>
-      <pubDate>Mon, 28 Dec 2026 02:59:06 +0000</pubDate>
+      <title>[HN] Gratitude in the Time of Private Equity</title>
+      <link>https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/</link>
+      <guid isPermaLink="true">https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/</guid>
+      <pubDate>Tue, 29 Dec 2026 03:48:08 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] My Little Software Factory</title>
-      <link>https://obryant.dev/p/little-software-factory/</link>
-      <guid isPermaLink="true">https://obryant.dev/p/little-software-factory/</guid>
-      <pubDate>Mon, 28 Dec 2026 02:42:00 +0000</pubDate>
+      <title>[HN] DeFormer: Latent-Based Music Source Separation Beyond Four Stems</title>
+      <link>https://facebookresearch.github.io/DeFormer/</link>
+      <guid isPermaLink="true">https://facebookresearch.github.io/DeFormer/</guid>
+      <pubDate>Tue, 29 Dec 2026 02:34:20 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Anthropic engineer confirms putting a trojan in Claude Desktop</title>
-      <link>https://twitter.com/addyosmani/status/2137276318526148657</link>
-      <guid isPermaLink="true">https://twitter.com/addyosmani/status/2137276318526148657</guid>
-      <pubDate>Mon, 28 Dec 2026 02:32:15 +0000</pubDate>
+      <title>[HN] OpenRouter for Uncensored Models</title>
+      <link>https://openuncensored.com</link>
+      <guid isPermaLink="true">https://openuncensored.com</guid>
+      <pubDate>Tue, 29 Dec 2026 01:30:04 +0000</pubDate>
     </item>
   </channel>
 </rss>
