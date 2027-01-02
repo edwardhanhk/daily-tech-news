@@ -4,37 +4,37 @@
     <title>每日科技热帖</title>
     <link>https://github.com/edwardhanhk/daily-tech-news</link>
     <description>每日自动抓取 Hacker News 和 Reddit 科技热帖</description>
-    <lastBuildDate>Fri, 01 Jan 2027 05:52:51 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:21:12 +0000</lastBuildDate>
     <generator>GitHub Actions + Python</generator>
     <item>
-      <title>[HN] We made a singular update to our math repo</title>
-      <link>https://twitter.com/danintheory/status/2138766014485864878</link>
-      <guid isPermaLink="true">https://twitter.com/danintheory/status/2138766014485864878</guid>
-      <pubDate>Thu, 31 Dec 2026 23:49:51 +0000</pubDate>
+      <title>[HN] Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]</title>
+      <link>https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf</link>
+      <guid isPermaLink="true">https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf</guid>
+      <pubDate>Sat, 02 Jan 2027 04:43:15 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] The Joy of Kintsugi</title>
-      <link>https://www.autodidacts.io/the-joy-of-kintsugi/</link>
-      <guid isPermaLink="true">https://www.autodidacts.io/the-joy-of-kintsugi/</guid>
-      <pubDate>Fri, 01 Jan 2027 04:28:53 +0000</pubDate>
+      <title>[HN] StarCraft Ghost Full Game Restored (Mostly)</title>
+      <link>https://ghost.hack.build</link>
+      <guid isPermaLink="true">https://ghost.hack.build</guid>
+      <pubDate>Sat, 02 Jan 2027 04:13:42 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] The Rest Is Noise</title>
-      <link>https://blog.coredump.cx/p/the-rest-is-noise</link>
-      <guid isPermaLink="true">https://blog.coredump.cx/p/the-rest-is-noise</guid>
-      <pubDate>Fri, 01 Jan 2027 01:23:40 +0000</pubDate>
+      <title>[HN] Stewart Brand has died</title>
+      <link>https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html</guid>
+      <pubDate>Sat, 02 Jan 2027 02:42:33 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] Keeping SSH keys off my laptop</title>
-      <link>https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/</link>
-      <guid isPermaLink="true">https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/</guid>
-      <pubDate>Fri, 01 Jan 2027 01:13:03 +0000</pubDate>
+      <title>[HN] 174 new Polymarket accounts bet 18.6x normal before the Iran strike</title>
+      <link>https://www.petervijeh.com/projects/iran-strike</link>
+      <guid isPermaLink="true">https://www.petervijeh.com/projects/iran-strike</guid>
+      <pubDate>Sat, 02 Jan 2027 01:59:26 +0000</pubDate>
     </item>
     <item>
-      <title>[HN] The $25B Eigenvector (2006) [pdf]</title>
-      <link>https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf</link>
-      <guid isPermaLink="true">https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf</guid>
-      <pubDate>Fri, 01 Jan 2027 00:33:49 +0000</pubDate>
+      <title>[HN] 2026 in LLMs: The year of tools in a loop</title>
+      <link>https://simonwillison.net/2027/Jan/1/2026-in-llms/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2027/Jan/1/2026-in-llms/</guid>
+      <pubDate>Sat, 02 Jan 2027 01:14:47 +0000</pubDate>
     </item>
   </channel>
 </rss>
